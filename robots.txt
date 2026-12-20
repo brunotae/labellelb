@@ -1,4 +1,6 @@
 User-agent: *
+Allow: /nova/inbox.json
+Allow: /nova/trends.json
 Allow: /
 Disallow: /nova/
 
