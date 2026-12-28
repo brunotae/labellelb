@@ -3,6 +3,672 @@
  "note": "노바 편집실 — 관리자 검토 전 원고와 트렌드 후보. 홈페이지에 자동 게시되지 않습니다.",
  "drafts": [
   {
+   "id": "2026-12-korea-health-checkup-trip",
+   "category": "medical",
+   "countries": [
+    "KR",
+    "US",
+    "CA",
+    "MN"
+   ],
+   "read_min": 6,
+   "title_ko": "여행 가방에 '건강검진'을 넣기 전에: 외국인 검진이 늘어난 해, 예약 전 확인할 다섯 가지",
+   "title_en": "Before you pack a health checkup into your trip: five things to check as more foreigners get screened in Korea",
+   "summary_ko": "한국에서 건강검진을 받는 외국인이 해마다 최대치를 경신하고 있습니다. 미국·캐나다·몽골 환자의 증가세, '많이 받을수록 좋다'는 착각에 대한 영상의학 전문가들의 경고, 진정 내시경과 비행 일정, 결과지와 귀국 후 관리까지 여행 속 검진을 계획할 때 확인할 것을 정리했습니다.",
+   "summary_en": "Foreign patients getting health checkups in Korea keep hitting records. Here is the growth from the US, Canada and Mongolia, why radiologists warn that more tests are not always better, and what to check on sedated endoscopy, flights, results reports and follow-up care when you plan a checkup into your trip.",
+   "key_points_ko": [
+    "2025년 한국에서 건강검진을 받은 외국인 환자는 6만5,228명으로 17.0% 늘었고, 진료과별 4위였다(보건복지부)",
+    "2025년 미국인 환자는 17만3,363명(70.4%↑), 캐나다 2만3,624명(59.1%↑), 몽골 3만5,586명(38.3%↑)이었다",
+    "영상 검사의 15~30%에서 우연 발견이 나오며 대부분 치료가 필요 없다. 증상 없는 사람의 전신 MRI는 이익의 근거가 제한적이라는 지적이 있다",
+    "진정 내시경 당일은 운전하지 않고, 용종 절제 시 1주일간 비행을 피하라는 병원 안내가 있어 귀국 일정을 미리 상의한다",
+    "결과지 언어·영상 사본·후속 진료 연결을 예약 전에 확인하고, 검진 항목은 자격 있는 의료 전문가와 상의한다"
+   ],
+   "key_points_en": [
+    "65,228 foreign patients had health checkups in Korea in 2025, up 17.0%, ranking fourth among services sought (Ministry of Health and Welfare)",
+    "In 2025, patients from the US reached 173,363 (up 70.4%), Canada 23,624 (up 59.1%) and Mongolia 35,586 (up 38.3%)",
+    "15–30% of imaging studies show an incidental finding, most needing no treatment, and evidence for whole-body MRI in people without symptoms is limited",
+    "Do not drive on the day of a sedated endoscopy, and plan your flight home with the team, since one hospital advises a week without flying after polyp removal",
+    "Confirm report language, image copies and follow-up before booking, and choose tests with a qualified medical professional"
+   ],
+   "body_ko": "한국 여행 일정표에 '피부과 상담' 옆으로 '건강검진'이 함께 적히는 일이 늘고 있습니다. 하루 만에 여러 검사를 받고 결과까지 빠르게 받아 볼 수 있다는 이야기가 해외 커뮤니티에서 퍼지면서입니다. 그런데 검진은 쇼핑처럼 '많이 담을수록 이득'인 일정이 아닙니다. 진정(수면) 내시경 뒤에는 하루를 비워야 하고, 결과지에 적힌 한 줄이 귀국 후 몇 달의 일정을 바꾸기도 합니다. 여행 속 검진, 무엇부터 따져 봐야 할까요?\n\n## 숫자로 보는 'K-건강검진'\n\n보건복지부에 따르면 2025년 한국에서 건강검진을 받은 외국인 환자는 6만5,228명으로 전년보다 17.0% 늘었습니다. 진료과별로 보면 피부과, 성형외과, 내과통합에 이어 네 번째입니다(머니투데이, 11월 15일). 올해도 흐름은 이어지고 있습니다. KMI한국의학연구소는 1~11월 자사 검진센터의 외국인 수검자가 전년 같은 기간보다 약 44% 늘었고, 미국·캐나다 등 북미 국적 비중이 높다고 밝혔습니다.\n\n- **미국:** 2025년 한국을 찾은 미국인 환자는 17만3,363명으로 70.4% 늘었습니다(코리아타임스, 12월 25일).\n- **캐나다:** 2만3,624명으로 59.1% 늘었습니다(같은 기사).\n- **몽골:** 3만5,586명으로 38.3% 늘었습니다(코리아헤럴드).\n- **지역:** 광주에서는 외국인 환자 가운데 검진센터 이용이 33.4%로 가장 많았습니다(MTN, 12월 22일).\n\n> 검진은 '얼마나 많이 받았나'보다 '결과를 어떻게 이어 가나'로 완성됩니다.\n\n## '많이 받을수록 좋다'는 착각\n\n검사 항목이 늘면 안심도 커질 것 같지만, 영상의학 전문가들의 생각은 조금 다릅니다. 미국 미시간대 영상의학과 매슈 대븐포트 교수는 성인 영상 검사의 약 15~30%에서 하나 이상의 '우연 발견(incidental finding)'이 나오며, 대부분은 치료가 필요 없다고 설명합니다. 이런 소견이 추가 검사와 불안으로 이어질 수 있다는 점도 함께 지적합니다(미시간 메디슨).\n\n북미영상의학회(RSNA)도 7월, 증상 없는 사람을 대상으로 한 전신 MRI 검진이 빠르게 늘고 있지만 임상적 이익에 대한 근거는 아직 제한적이라는 전문가들의 우려를 전했습니다. 네덜란드에서는 건강한 사람의 선별 목적 전신 MRI가 허용되지 않는다는 현지 영상의학과 교수의 발언도 소개했습니다.\n\n검진 항목은 나이, 성별, 가족력, 지금 있는 증상에 따라 달라져야 합니다. 상담 전에 '나에게 왜 이 검사가 필요한가'를 묻는 것만으로도 선택은 훨씬 분명해집니다.\n\n## 여행 일정에 검진을 넣을 때 확인할 다섯 가지\n\n1. **검진은 일정 앞쪽에:** 결과 설명이나 추가 진료가 필요할 수 있으므로 귀국 직전보다 여행 초반이 여유롭습니다.\n2. **진정 내시경 뒤에는 하루를 비우기:** 세브란스병원 검진센터는 진정 내시경 뒤 하루 종일 운전을 삼가고 보호자와 동반하도록 안내합니다. 식약처와 대한마취통증의학회는 회복이 빠르다고 알려진 약물도 행동 장애가 12시간까지 이어질 수 있다며 당일 운전을 금지하라고 당부했습니다.\n3. **용종 절제 가능성과 비행 일정:** 같은 병원은 대장내시경 중 용종을 떼어 냈다면 1주일간 음주, 비행기 탑승, 무리한 운동을 피하라고 안내합니다. 대장내시경을 계획한다면 귀국 항공편 날짜를 의료진과 미리 상의하세요.\n4. **미리 알릴 정보:** 복용 중인 약(특히 혈액을 묽게 하는 약, 당뇨약), 알레르기, 임신 가능성, 몸속 금속 삽입물이나 심박동기, 이전 검진 결과를 준비합니다.\n5. **결과를 집으로 가져가는 법:** 결과지를 어떤 언어로, 언제 받는지, 영상 사본을 받을 수 있는지, 이상 소견이 나오면 누가 설명하고 어디로 연결하는지 확인합니다. 귀국 후에는 결과지를 들고 현지 주치의와 상의하는 것이 좋습니다.\n\n## 귀국 후 관리, 제도도 움직이고 있다\n\n검진의 가장 큰 숙제는 '그다음'입니다. 지난 5월 공포된 개정 의료해외진출법은 외국인 환자 유치 의료기관 소속 의사가 초진 외국인 환자에게도 비대면으로 사전·사후 상담과 진단, 처방을 할 수 있는 근거를 담았습니다. 이 법은 공포 1년 뒤부터 시행되며, 복지부는 하위 법령을 준비하고 있습니다(보건복지부, 5월 26일). 시행 전인 지금은 결과 설명과 후속 진료를 어떻게 받을지 예약 단계에서 직접 확인해 두어야 합니다.\n\n## 한눈에 정리\n\n- 2025년 외국인 건강검진 환자는 6만5,228명으로 17.0% 늘었고, 미국·캐나다·몽골 환자도 크게 늘었습니다.\n- 검사가 많다고 더 좋은 검진은 아닙니다. 증상 없는 사람의 전신 영상 검진은 이익의 근거가 제한적이라는 지적이 있습니다.\n- 진정 내시경 당일은 운전하지 말고, 용종 절제 가능성이 있다면 비행 일정을 미리 상의합니다.\n- 결과지 언어와 영상 사본, 후속 진료 연결 방법을 예약 전에 확인합니다.\n\n## 라벨르엘비와 함께\n\n라벨르엘비의 리셋미(RESET美)는 한국 방문 전 상담에서 관심 있는 진료와 여행 일정을 함께 정리하고, 외국인 환자 유치 등록 의료기관과의 상담으로 연결합니다. 피부 관리와 검진을 한 번에 계획한다면, 어느 쪽을 먼저 둘지부터 의료진과 상의해 보세요. 이 글은 일반 정보이며 진단이나 치료를 대신하지 않습니다. 검진 항목 선택과 검사 전후 주의사항은 반드시 자격을 갖춘 의료 전문가와 상담하시기 바랍니다.",
+   "body_en": "More travelers to Korea now pencil in a health checkup next to the dermatology consultation. Word has spread in overseas communities that you can complete many tests in a single day and get results quickly. But a checkup is not shopping, where more in the basket means a better deal. A sedated endoscopy means keeping the rest of the day free, and a single line in a results report can reshape the months after you fly home. So what should you weigh before you book a checkup into your trip?\n\n## K-checkups in numbers\n\nAccording to Korea's Ministry of Health and Welfare, 65,228 foreign patients had health checkups in Korea in 2025, up 17.0% from a year earlier. Checkups ranked fourth among the services foreign patients sought, after dermatology, plastic surgery and internal medicine (Money Today, November 15). The trend has continued this year: the Korea Medical Institute (KMI) says foreign examinees at its centers rose about 44% year on year from January to November, with a high share from North America.\n\n- **United States:** American patients in Korea reached 173,363 in 2025, up 70.4% (The Korea Times, December 25).\n- **Canada:** 23,624, up 59.1% (same report).\n- **Mongolia:** 35,586, up 38.3% (The Korea Herald).\n- **Beyond Seoul:** In Gwangju, checkup centers were the top destination for foreign patients, at 33.4% (MTN, December 22).\n\n> A checkup is complete not when you have taken the most tests, but when you know what to do with the results.\n\n## The myth that more tests are better\n\nMore tests can feel like more reassurance, but radiologists see it differently. Matthew Davenport, a radiologist at the University of Michigan, notes that roughly 15% to 30% of adult imaging studies contain at least one incidental finding, and that most do not need treatment. Such findings can still lead to more tests and more worry (Michigan Medicine).\n\nIn July, the Radiological Society of North America (RSNA) reported that whole-body MRI screening of people without symptoms is expanding fast, even as radiology leaders warn that evidence of its clinical benefit remains limited. It also quoted a Dutch radiologist saying that whole-body MRI for screening healthy people is not allowed in the Netherlands.\n\nThe right tests depend on your age, sex, family history and any current symptoms. Simply asking \"why do I need this test?\" before you book makes the choice much clearer.\n\n## Five things to check before adding a checkup to your trip\n\n1. **Put the checkup early in your trip:** You may need time for a results explanation or a follow-up appointment, so the start of your stay is better than the day before your flight.\n2. **Keep the day free after a sedated endoscopy:** Severance Hospital's checkup center asks patients not to drive for the rest of the day and to come with a companion. Korea's Ministry of Food and Drug Safety and the Korean Society of Anesthesiologists have warned that even fast-acting sedatives can impair normal functioning for up to 12 hours, and that patients should not drive that day.\n3. **Polyp removal and your flight home:** The same hospital advises avoiding alcohol, flying and strenuous exercise for a week if a polyp is removed during a colonoscopy. If a colonoscopy is on your list, discuss your return flight date with the medical team in advance.\n4. **Information to share beforehand:** Prepare a list of your medications (especially blood thinners and diabetes drugs), allergies, any chance of pregnancy, metal implants or a pacemaker, and previous checkup results.\n5. **Bringing your results home:** Ask in which language and when you will receive your report, whether you can get copies of your images, and who will explain any abnormal finding and where you would be referred. Once home, take the report to your own doctor.\n\n## Follow-up care: the rules are changing\n\nThe hardest part of a checkup is what comes next. A revised law promulgated in May gives physicians at clinics registered to treat international patients a legal basis to provide remote pre- and post-visit consultations, diagnosis and prescriptions, including to first-time foreign patients. The law takes effect one year after promulgation, and the health ministry is preparing the detailed rules (Ministry of Health and Welfare, May 26). Until then, confirm at the booking stage how you will receive your results explanation and any follow-up care.\n\n## Key takeaways\n\n- Foreign checkup patients in Korea reached 65,228 in 2025, up 17.0%, and patients from the US, Canada and Mongolia rose sharply.\n- More tests do not make a better checkup. Experts note that evidence for whole-body imaging of people without symptoms is limited.\n- Do not drive on the day of a sedated endoscopy, and discuss your flight if a polyp might be removed.\n- Before booking, confirm the report language, image copies and how follow-up care will work.\n\n## Working with La Belle LB\n\nLa Belle LB's RESET美 starts with a pre-trip consultation that maps the care you are interested in alongside your travel plans, then connects you with clinics registered to treat international patients. If you are planning skin care and a checkup on the same trip, start by asking the medical team which should come first. This article is general information and does not replace diagnosis or treatment. Always consult a qualified medical professional about which tests to choose and how to prepare for them.",
+   "seo": {
+    "title_ko": "한국 건강검진 여행 체크리스트: 예약 전 확인할 5가지",
+    "title_en": "Health checkups in Korea: 5 things to check before you book",
+    "desc_ko": "2025년 외국인 건강검진 환자 6만5,228명. 많이 받을수록 좋다는 착각, 진정 내시경과 비행 일정, 결과지와 귀국 후 관리까지 여행 속 검진 체크리스트를 정리했습니다.",
+    "desc_en": "Foreign checkup patients in Korea hit a record in 2025. Why more tests aren't always better, sedated endoscopy and flights, and how to bring your results home.",
+    "keywords": [
+     "한국 건강검진 외국인",
+     "K-건강검진",
+     "건강검진 여행",
+     "수면내시경 주의사항",
+     "대장내시경 용종 비행기",
+     "전신 MRI 검진",
+     "외국인 환자 비대면 진료",
+     "health checkup in Korea",
+     "Korea medical checkup for foreigners",
+     "medical tourism Korea 2026",
+     "sedated endoscopy travel",
+     "whole-body MRI screening"
+    ]
+   },
+   "cta": "resetme",
+   "medical_review": true,
+   "sources": [
+    [
+     "머니투데이 · 이제는 'K-건강검진'…외국인 환자 몰린다 (2026-11-15)",
+     "https://www.mt.co.kr/article/2026111316293697780",
+     "2026-11-15"
+    ],
+    [
+     "The Korea Times · Affordable health checkups draw more foreign patients to Korea (2026-12-25)",
+     "https://www.koreatimes.co.kr/southkorea/health/20261225/affordable-health-checkups-draw-more-foreign-patients-to-korea",
+     "2026-12-25"
+    ],
+    [
+     "The Korea Herald · Gangseo-gu medical tourism event in Mongolia (몽골 환자 2025년 35,586명) (2026-11)",
+     "https://www.koreaherald.com/article/10924121",
+     "2026-11"
+    ],
+    [
+     "MTN · 서울은 피부과, 광주·강원은 건강검진…외국인 환자 200만 시대 '의료지도' (2026-12-22)",
+     "https://news.mtn.co.kr/article/2026122209042530920",
+     "2026-12-22"
+    ],
+    [
+     "Michigan Medicine · Whole-body MRIs aren't as beneficial as they seem",
+     "https://michiganmedicine.org/health-lab/whole-body-mris-arent-beneficial-they-seem",
+     "2026-12-27"
+    ],
+    [
+     "RSNA · Whole-Body MRI Expands, Leaving Patients Weighing Risks (2026-07)",
+     "https://www.rsna.org/news/2026/july/whole-body-mri",
+     "2026-07"
+    ],
+    [
+     "세브란스병원 헬스체크업 · 검진 주의사항(진정내시경·대장내시경)",
+     "https://sev.severance.healthcare/sev/patient-carer/appointment/checkup/health-ready03.do",
+     "2026-12-27"
+    ],
+    [
+     "SBS Biz · 식약처 \"내시경 등 수면마취 후 절대 운전 금지\" (2024-08-01)",
+     "https://biz.sbs.co.kr/amp/article/20000184937",
+     "2024-08-01"
+    ],
+    [
+     "KDI 경제교육·정보센터(보건복지부) · \"외국인환자도 온라인으로 진료받는다\" 의료해외진출법 개정안 공포 (2026-05-26)",
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=281585",
+     "2026-05-26"
+    ],
+    [
+     "한국경제 · 내년부터 외국인 환자도 비대면 진료 (공포 1년 후 시행) (2026-05-26)",
+     "https://www.hankyung.com/article/2026052691307",
+     "2026-05-26"
+    ]
+   ],
+   "cover_ai": false,
+   "written": "2026-12-27",
+   "cover": "nova/covers/2026-12-korea-health-checkup-trip.webp"
+  },
+  {
+   "id": "2026-12-nad-skin-longevity",
+   "category": "wellaging",
+   "countries": [
+    "KR",
+    "US",
+    "AE",
+    "SG"
+   ],
+   "read_min": 6,
+   "title_ko": "바르는 NAD, 맞는 NAD: '피부 장수' 열풍에서 화장품과 시술을 구분하는 법",
+   "title_en": "NAD you apply, NAD you inject: separating skincare from treatment in the skin-longevity boom",
+   "summary_ko": "'NAD'와 '피부 장수'가 2026년 K-뷰티 키워드로 꼽혔습니다. NAD+가 무엇인지, 바르는 NAD의 흡수 한계와 전구체, 기업 연구를 읽는 법, 그리고 해외에서 유행하는 NAD+ 수액이 왜 의료 행위인지 정리했습니다.",
+   "summary_en": "\"NAD\" and \"skin longevity\" were named among K-beauty's keywords of 2026. What NAD+ is, why applied NAD has absorption limits, how to read company studies, and why the NAD+ drips trending abroad are a medical procedure.",
+   "key_points_ko": [
+    "글로우픽은 NAD·포스트 PDRN·고농도 비타민C와 '스킨 롱제비티'를 2026년 트렌드로 꼽았다(FASHIONSNAP)",
+    "NAD+는 분자가 커서 바를 때 표피 통과에 한계가 있고, 전구체인 나이아신아마이드가 함께 쓰인다(NBC 뉴스, 피부과 전문의)",
+    "기업의 세포·조직 연구는 인체시험이 아니며, 'DNA 복구'·'노화 역전' 같은 표현은 화장품 효과로 볼 수 없다",
+    "NAD+ 수액은 의료 행위로, 안전성·효과 근거가 제한적이며 국내에서는 허가 주사제가 아니라는 보도가 있다",
+    "수액·주사를 고민한다면 자격 있는 의료 전문가와 먼저 상담한다"
+   ],
+   "key_points_en": [
+    "Glowpick named NAD, post-PDRN, high-strength vitamin C and \"skin longevity\" as 2026 trends (FASHIONSNAP)",
+    "NAD+ is a large molecule that penetrates skin poorly, so formulas pair it with precursors such as niacinamide (NBC News, dermatologist)",
+    "Company studies in cells and tissue are not human trials, and claims like \"repairs DNA\" or \"reverses aging\" are not cosmetic effects",
+    "NAD+ drips are a medical procedure with limited safety and efficacy evidence, and reports say NAD+ is not an approved injectable in Korea",
+    "If you are considering a drip or shot, consult a qualified medical professional first"
+   ],
+   "body_ko": "연말이 되면 '올해의 성분'이 정리됩니다. 2026년 K-뷰티 결산에서 자주 보인 단어는 'NAD'와 '피부 장수(스킨 롱제비티)'였습니다. 앰플과 크림에 NAD가 들어가고, 해외에서는 같은 이름의 수액과 주사가 '젊어지는 링거'로 소개됩니다. 그런데 바르는 NAD와 맞는 NAD는 같은 것일까요? 그리고 둘 다, 광고만큼 효과가 확인됐을까요?\n\n## '피부 장수'라는 새 유행어\n\n일본 패션 매체 FASHIONSNAP은 12월 3일 2026년 K-뷰티를 돌아보며, 국내 화장품 리뷰 플랫폼 글로우픽이 NAD, 포스트 PDRN, 고농도 비타민C와 함께 '스킨 롱제비티'를 올해의 트렌드로 꼽았다고 전했습니다. 시장조사기관 민텔도 2025년 서울뷰티위크에서 NAD+를 '장수 뷰티'의 핵심 성분으로 소개했습니다(코스모닝).\n\n> 빠른 변화보다 '오래 건강한 피부'를 말하는 시대. 그만큼 근거를 묻는 질문도 길어져야 합니다.\n\n## NAD+는 무엇이고, 왜 주목받나\n\nNAD+(니코틴아마이드 아데닌 디뉴클레오티드)는 우리 몸의 모든 세포에 있는 보조효소로, 에너지를 만들고 손상을 복구하는 과정에 관여합니다. 나이가 들수록 체내 수치가 줄어든다는 연구가 이어지면서 노화 연구의 관심 대상이 됐고, 그 관심이 보충제와 수액을 거쳐 화장품으로 옮겨 왔습니다.\n\n다만 연구실의 흥분과 진열대의 약속 사이에는 거리가 있습니다. NAD+ 연구를 이끄는 미국 델라웨어 인지노화연구센터의 크리스토퍼 마텐스 센터장은 NPR 인터뷰에서 지금의 열풍을 두고 '수레가 말보다 한참 앞서 있다'고 표현했습니다.\n\n## 바르는 NAD: 기대할 것과 확인할 것\n\n피부과 전문의들이 공통으로 짚는 한계는 크기입니다. 미국 피부과 전문의 아네타 레슈코는 NBC 뉴스에서 NAD+는 분자가 커서 피부에 직접 발랐을 때 표피를 잘 통과하지 못한다고 설명했습니다. 그래서 많은 제품이 NAD+ 자체보다 피부가 NAD+를 만드는 데 쓰는 재료, 즉 전구체를 함께 담습니다. 대표적인 것이 나이아신아마이드(비타민 B3)입니다.\n\n국내 기업들은 전달 기술로 이 한계를 넘으려 합니다. LG생활건강은 GIST와 함께 NAD를 리포좀으로 안정화한 원료의 효과를 세포와 피부 조직 수준에서 확인했다고 8월 발표했습니다(Materials Today Bio 게재). 다만 발표에 사람을 대상으로 한 시험은 포함되지 않았습니다. 세포·조직 실험 결과가 곧 내 얼굴에서의 변화를 뜻하지는 않습니다.\n\n라벨을 볼 때는 다음을 확인해 보세요.\n\n- **NAD인가, 전구체인가:** 전성분에서 NAD, NMN, 나이아신아마이드가 각각 들어 있는지 봅니다.\n- **기능성 표시:** 한국에서 나이아신아마이드는 식약처 고시 함량(2~5%)을 충족하면 미백 기능성 원료로 쓰입니다(마리끌레르 코리아). 'NAD' 자체로 인정된 주름·미백 기능성 항목은 따로 확인이 필요합니다.\n- **표현의 수위:** 화장품은 피부를 가꾸는 제품입니다. 'DNA 복구', '세포 재생', '노화 역전'처럼 의약품을 연상시키는 표현은 화장품의 효과로 받아들이지 않는 것이 안전합니다.\n\n## 맞는 NAD: 수액은 '웰니스'가 아니라 의료 행위다\n\nNAD+ 수액은 UAE 웰니스 클리닉에서 흔한 메뉴가 됐습니다. 걸프뉴스(12월 8일)는 두바이의 한 의사가 이를 간편한 웰니스가 아니라 의료 시술로 대해야 한다고 조언했다고 전했습니다. 2026년 2월 Frontiers in Aging에 실린 연구도 웰니스 시설에서 정맥 NAD+가 널리 제공되지만 안전성과 효과에 대한 평가가 부족하다고 지적했습니다.\n\n- **보고된 불편감:** 홍조, 메스꺼움, 복부 경련, 두통, 가슴 답답함 등이 주입 속도와 관련해 나타날 수 있습니다(걸프뉴스).\n- **먼저 상의해야 할 사람:** 임신·수유 중이거나 암 치료 이력, 심장·신장·간 질환, 복용 중인 약이 있다면 반드시 의사와 먼저 상의합니다.\n- **한국에서는:** NAD+는 국내에서 허가된 주사제가 아니어서 수액으로 직접 투여할 수 없다고 보도됐습니다(레이디경향, 10월). 해외에서 맞고 오는 경우에도 같은 질문이 필요합니다.\n\n## 한눈에 정리\n\n- 'NAD'와 '피부 장수'는 2026년 K-뷰티의 대표 키워드로 꼽혔습니다.\n- 바르는 NAD+는 분자가 커서 흡수에 한계가 있어, 전구체(나이아신아마이드 등)와 전달 기술이 핵심입니다.\n- 기업의 세포·조직 연구는 의미 있는 출발점이지만 인체시험과는 다릅니다.\n- NAD+ 수액·주사는 의료 행위이며, 효과와 안전성 근거가 아직 제한적입니다.\n\n## 라벨르엘비와 함께\n\n라벨르엘비의 리셋미(RESET美)는 한국 방문 전 상담에서 지금 쓰는 제품과 관심 있는 시술을 함께 정리하고, 등록 의료기관과의 상담으로 연결합니다. 화장품으로 충분한 고민과 진료가 필요한 고민을 나누는 것만으로도 선택이 훨씬 단순해집니다. 이 글은 일반 정보이며 진단이나 치료를 대신하지 않습니다. 수액·주사를 포함한 모든 시술은 반드시 자격을 갖춘 의료 전문가와 상담하시기 바랍니다.",
+   "body_en": "Every December brings a verdict on the ingredient of the year. In the 2026 K-beauty recaps, two words kept coming up: \"NAD\" and \"skin longevity.\" NAD now shows up in ampoules and creams, while abroad the same name is sold as a drip or a shot promising to turn back the clock. But is the NAD you apply the same as the NAD you inject? And has either been proven to do what the ads suggest?\n\n## \"Skin longevity,\" the new buzzword\n\nLooking back on K-beauty in 2026, the Japanese fashion outlet FASHIONSNAP reported on December 3 that Glowpick, a leading Korean beauty review platform, named NAD, post-PDRN and high-strength pure vitamin C as this year's ingredient trends, along with \"skin longevity.\" Market researcher Mintel had already presented NAD+ as a core ingredient of \"longevity beauty\" at Seoul Beauty Week in 2025 (Cosmorning).\n\n> When beauty talks about skin that stays healthy for longer, the questions about evidence need to get longer too.\n\n## What NAD+ is, and why it draws attention\n\nNAD+ (nicotinamide adenine dinucleotide) is a coenzyme found in every cell, involved in producing energy and repairing damage. Research suggesting that levels fall with age made it a focus of aging science, and that interest has moved from supplements and drips into skincare.\n\nThere is still a gap between lab excitement and shelf promises. Christopher Martens, director of the Delaware Center for Cognitive Aging Research and an NAD+ researcher, told NPR that in the current boom \"the cart may be well ahead of the horse.\"\n\n## NAD you apply: what to expect and what to check\n\nThe limit dermatologists most often mention is size. New York dermatologist Anetta Reszko told NBC News that NAD+ is a large molecule that does not penetrate the outer layer of skin well when applied directly. That is why many formulas pair it with precursors, the building blocks skin uses to make its own NAD+. The best known is niacinamide (vitamin B3).\n\nKorean companies are trying to solve the delivery problem. In August, LG H&H said that, working with GIST, it had shown effects of a liposome-stabilized NAD ingredient in cells and skin tissue, in a paper in Materials Today Bio. The announcement did not include a study in people. Results in cells or tissue samples do not mean the same change will happen on your face.\n\nWhen you read the label, check:\n\n- **NAD or precursor:** Look for NAD, NMN and niacinamide separately in the ingredient list.\n- **Functional claims:** In Korea, niacinamide counts as an approved brightening ingredient when used at the official 2–5% range (Marie Claire Korea). Whether a product's NAD itself carries any approved claim needs checking separately.\n- **The strength of the wording:** Cosmetics care for the skin. Treat drug-like phrases such as \"repairs DNA,\" \"regenerates cells\" or \"reverses aging\" as outside what a cosmetic can claim.\n\n## NAD you inject: a drip is a medical procedure, not wellness\n\nNAD+ drips have become a standard menu item at wellness clinics in the UAE. Gulf News reported on December 8 that a Dubai doctor urges residents to treat them as a medical procedure rather than a quick wellness fix. A study published in Frontiers in Aging in February 2026 likewise noted that wellness settings widely offer intravenous NAD+ despite limited evaluation of its safety and effectiveness.\n\n- **Reported discomfort:** Flushing, nausea, stomach cramps, headache and chest tightness, often linked to infusion speed (Gulf News).\n- **Talk to a doctor first if:** You are pregnant or breastfeeding, have a history of cancer, heart, kidney or liver disease, or take regular medication.\n- **In Korea:** NAD+ is reported not to be an approved injectable, so it cannot be given directly as a drip (Lady Kyunghyang, October). The same questions apply if you get one abroad.\n\n## Key takeaways\n\n- \"NAD\" and \"skin longevity\" were named among K-beauty's defining keywords of 2026.\n- Applied NAD+ is a large molecule with limited absorption, so precursors such as niacinamide and delivery technology matter most.\n- Company studies in cells and tissue are a meaningful start, but they are not human trials.\n- NAD+ drips and shots are medical procedures, and evidence on their benefits and safety is still limited.\n\n## Working with La Belle LB\n\nLa Belle LB's RESET美 starts with a pre-trip consultation that maps the products you use and the treatments you are curious about, then connects you with registered clinics in Korea. Simply separating what skincare can handle from what needs a doctor makes the choice much clearer. This article is general information and does not replace diagnosis or treatment. Always consult a qualified medical professional about any procedure, including drips and injections.",
+   "seo": {
+    "title_ko": "NAD 화장품 vs NAD 수액: 피부 장수 성분, 무엇을 믿을까",
+    "title_en": "NAD+ skincare vs NAD+ drips: what the skin-longevity trend can and can't do",
+    "desc_ko": "2026년 K-뷰티 키워드 'NAD'와 '피부 장수'. 바르는 NAD의 흡수 한계와 전구체, 기업 연구 읽는 법, NAD+ 수액이 의료 행위인 이유를 정리했습니다.",
+    "desc_en": "NAD and skin longevity defined K-beauty in 2026. Why applied NAD+ has limits, how to read the labels and studies, and why NAD+ drips are a medical procedure.",
+    "keywords": [
+     "NAD 화장품",
+     "NAD+ 앰플",
+     "피부 장수",
+     "스킨 롱제비티",
+     "슬로우에이징",
+     "나이아신아마이드",
+     "NMN",
+     "NAD 수액",
+     "NAD+ skincare",
+     "skin longevity",
+     "NAD+ IV drip",
+     "niacinamide",
+     "K-beauty anti-aging 2026"
+    ]
+   },
+   "cta": "resetme",
+   "medical_review": true,
+   "sources": [
+    [
+     "FASHIONSNAP · 韓国コスメの勢いは? 2026年のK-Beautyを振り返る (글로우픽 2026 트렌드 인용, 2026-12-03)",
+     "https://www.fashionsnap.com/article/2026-k-beauty/",
+     "2026-12-03"
+    ],
+    [
+     "코스모닝 · 민텔 \"2025 글로벌 뷰티 성분 트렌드: NAD+를 주목하라\" (2025-08-28)",
+     "https://www.cosmorning.com/mobile/article.html?no=51144",
+     "2025-08-28"
+    ],
+    [
+     "NPR · Marketers say NAD+ pills and infusions can boost longevity. What's the evidence? (2026-05-11)",
+     "https://www.npr.org/2026/05/11/nx-s1-5813664/does-nad-live-up-the-hype",
+     "2026-05-11"
+    ],
+    [
+     "NBC News Select · Can NAD+ skin care reverse signs of aging? Derms weigh in (2026-02-18)",
+     "https://www.nbcnews.com/select/shopping/nad-skin-care-rcna259545",
+     "2026-02-18"
+    ],
+    [
+     "LG · LG생활건강, 항노화 성분 'NAD+' 효능 연구 SCI급 저널 게재 (GIST 공동연구, Materials Today Bio) (2026-08-20)",
+     "https://www.lg.co.kr/media/release/30472",
+     "2026-08-20"
+    ],
+    [
+     "마리끌레르 코리아 · 니아신아마이드 성분 (식약처 미백 기능성 고시 함량 2~5% 안내) (2026-12-24 확인)",
+     "https://www.marieclairekorea.com/?p=219630",
+     "2026-12-24"
+    ],
+    [
+     "Gulf News · UAE residents advised to get medical screening before NAD+ IV drips (2026-12-08)",
+     "https://gulfnews.com/friday/uae-residents-advised-to-get-medical-screening-before-nad-iv-drips-1.500775297",
+     "2026-12-08"
+    ],
+    [
+     "레이디경향 · 일본 가서 맞고 온다는 항노화 주사제…'나드'가 뭔데? (2026-10-08)",
+     "https://lady.khan.co.kr/health/article/202610081604001",
+     "2026-10-08"
+    ]
+   ],
+   "cover_ai": false,
+   "written": "2026-12-24",
+   "cover": "nova/covers/2026-12-nad-skin-longevity.webp"
+  },
+  {
+   "id": "2026-12-winter-skin-barrier",
+   "category": "skin",
+   "countries": [
+    "KR",
+    "MN",
+    "CA",
+    "US"
+   ],
+   "read_min": 6,
+   "title_ko": "겨울 피부는 '물'보다 '벽'이 문제다: 건조한 계절, 피부장벽을 지키는 법",
+   "title_en": "In winter, it's the wall, not the water: how to protect your skin barrier in the dry season",
+   "summary_ko": "한국의 피부건조증 진료 환자는 2025년 10월에서 12월 사이 38.0% 늘었습니다. 겨울에 피부장벽이 약해지는 이유, 미국피부과학회와 국내 전문의가 권하는 다섯 가지 습관, '장벽 회복' 기능성화장품과 치료의 경계, 겨울에 한국 피부과를 찾을 때 준비할 것을 정리했습니다.",
+   "summary_en": "Dry-skin visits in Korea rose 38.0% from October to December 2025. Why the skin barrier weakens in winter, five habits recommended by the American Academy of Dermatology and Korean dermatologists, where barrier-repair cosmetics end and treatment begins, and how to prepare for a winter visit to a Korean dermatologist.",
+   "key_points_ko": [
+    "2025년 피부건조증 진료 환자는 10월 3만1,107명에서 12월 4만2,937명으로 38.0% 늘었다(건강보험심사평가원, 코메디닷컴)",
+    "국내 전문의는 12월 중순~1월을 경피 수분 손실이 가장 커지는 시기로 꼽는다",
+    "AAD 권고: 5~10분 미지근한 샤워, 물기 있을 때 보습, 향료 없는 크림·연고, 가습기 관리",
+    "'피부장벽 기능 회복으로 가려움 개선에 도움' 기능성화장품은 화장품이며 치료제가 아니다",
+    "가려움·갈라짐이 계속되거나 시술을 앞두고 있다면 자격 있는 전문의와 상담한다"
+   ],
+   "key_points_en": [
+    "Dry-skin visits in Korea rose from 31,107 in October 2025 to 42,937 in December, up 38.0% (HIRA, via Kormedi)",
+    "Korean dermatologists point to mid-December through January as the peak of transepidermal water loss",
+    "AAD advice: 5–10 minute warm showers, moisturize damp skin, fragrance-free creams or ointments, a clean humidifier",
+    "Korea's barrier-repair functional cosmetics help relieve itching; they are not a treatment",
+    "If itching or cracking persists, or a procedure is planned, consult a qualified dermatologist"
+   ],
+   "body_ko": "서울의 12월은 맑고 차갑습니다. 비행기에서 내려 호텔 히터 바람 아래 하룻밤을 보내고 나면, 거울 속 피부가 유난히 당기고 하얗게 일어나 있는 걸 발견하곤 합니다. 피부과 상담이나 시술을 위해 한국을 찾은 여행자라면 더 신경이 쓰입니다. 겨울에 피부를 관리하러 왔는데, 정작 겨울이 피부를 가장 거칠게 만드는 계절이라면 무엇부터 챙겨야 할까요?\n\n## 숫자로 보는 '겨울 피부'\n\n겨울 건조함은 기분 탓이 아닙니다. 건강보험심사평가원 보건의료빅데이터개방시스템에 따르면 2025년 피부건조증으로 진료받은 환자는 10월 3만1,107명에서 12월 4만2,937명으로 38.0% 늘었습니다. 1년 중 가장 많았던 달은 2월(4만4,109명), 가장 적었던 달은 8월(2만5,376명)이었습니다(코메디닷컴, 11월 30일).\n\n모델로피부과 박은상 원장은 엘르 코리아 인터뷰에서 12월 중순부터 1월까지를 경피 수분 손실이 가장 커지는 시기로 꼽았습니다. 각질층의 지질이 줄어 세포 사이가 느슨해지면 미세한 균열과 붉은 기, 거친 결이 생기기 쉽다는 설명입니다.\n\n> 겨울 피부의 문제는 '수분이 없다'기보다 '수분을 붙잡아 둘 벽이 약해졌다'는 데 있습니다.\n\n## 피부장벽, 왜 겨울에 무너질까\n\n피부의 가장 바깥층인 각질층은 벽돌(각질세포)과 그 사이를 메우는 회반죽(세라마이드·콜레스테롤·지방산 같은 지질)에 자주 비유됩니다. 차갑고 건조한 바깥 공기, 히터가 만든 마른 실내, 뜨거운 샤워가 겹치면 이 회반죽이 빠져나가고 수분은 더 쉽게 날아갑니다.\n\n- **바깥과 안의 온도 차:** 찬바람과 난방을 오가는 하루가 반복됩니다.\n- **뜨거운 물과 과한 세정:** 개운함 뒤에 피부 지질도 함께 씻겨 나갑니다.\n- **각질 밀기:** 임이석테마피부과 권현정 원장은 들뜬 각질을 스크럽으로 문질러 없애면 장벽이 손상돼 피부염으로 이어질 수 있다고 말합니다(엘르 코리아).\n\n## 오늘부터 바꿀 다섯 가지 습관\n\n미국피부과학회(AAD)와 국내 전문의들의 권고를 정리하면 핵심은 '덜 씻기고, 빨리 덮고, 공기를 챙기는 것'입니다.\n\n- **샤워는 짧고 미지근하게:** AAD는 목욕·샤워를 5~10분, 뜨겁지 않은 물로 하고 수건으로 문지르지 말고 두드려 말리라고 권합니다.\n- **물기가 남아 있을 때 보습:** 씻은 직후 피부가 촉촉할 때 바르고, 건조함이 느껴질 때마다 하루 여러 번 덧바릅니다.\n- **로션보다 크림이나 연고 타입:** 향료가 없는 제품을 고르고, 글리세린 같은 보습 성분과 세라마이드 같은 지질 성분이 함께 든 제품이 도움이 됩니다.\n- **실내 습도 챙기기:** 국내 보도에서는 실내 습도를 40~60%로 유지하라고 권합니다(코메디닷컴). 가습기는 곰팡이가 생기지 않게 자주 세척합니다(AAD).\n- **장갑과 부드러운 옷:** 찬 공기와 거친 니트가 직접 닿지 않게 합니다.\n\n## 라벨 읽기: 보습 화장품과 치료의 경계\n\n한국에는 '피부장벽의 기능을 회복하여 가려움 등의 개선에 도움을 주는 화장품'이라는 기능성화장품 유형이 있습니다. 식약처는 2020년 8월 화장품법 시행규칙을 개정하면서, 의약품으로 오인될 수 있다는 지적에 따라 이 유형에서 질병명인 '아토피'라는 표현을 뺐습니다(메디컬월드뉴스). 이 유형의 효과는 인체적용시험으로 확인해야 하며, 식약처는 관련 시험 가이드라인을 두고 있습니다.\n\n다만 기능성화장품도 화장품입니다. 건조함과 가려움 '개선에 도움'을 줄 수는 있지만 피부건조증이나 습진을 치료하는 약은 아닙니다. 가려움 때문에 잠을 설치거나, 긁어서 상처가 나거나, 꾸준히 관리해도 나아지지 않는다면 제품을 바꾸기보다 피부과 진료를 받는 것이 순서입니다(AAD).\n\n## 겨울에 한국 피부과를 찾는다면\n\n한국보건산업진흥원 통계를 인용한 파이낸셜뉴스 보도에 따르면 2025년 한국 피부과를 찾은 외국인 환자는 131만2,700명으로, 전체 외국인 환자의 62.9%였습니다. 겨울 일정이라면 다음을 미리 챙겨 두세요.\n\n- **상담 전에 알리기:** 평소 피부 상태와 최근 쓰는 제품, 특히 레티노이드나 각질 제거 제품 사용 여부를 의료진에게 말합니다.\n- **시술 후 관리는 담당 의료진 지침이 먼저:** 보습제나 세안 시점은 시술 종류에 따라 다를 수 있으니 임의로 판단하지 않습니다.\n- **이동 중에도 보습:** 건조한 기내와 호텔 객실에 대비해 평소 잘 맞던 보습제와 립밤을 기내용으로 챙깁니다.\n\n## 한눈에 정리\n\n- 한국의 피부건조증 진료 환자는 가을에서 겨울로 갈수록 늘어, 2025년 12월에는 10월보다 38.0% 많았습니다.\n- 겨울 건조함의 핵심은 약해진 피부장벽입니다. 짧고 미지근한 샤워, 젖은 피부 위 보습, 실내 습도 관리가 기본입니다.\n- 장벽 회복 기능성화장품은 개선에 '도움'을 주는 화장품이지 치료제가 아닙니다.\n- 가려움과 갈라짐이 계속되면 피부과 진료를 받으세요.\n\n## 라벨르엘비와 함께\n\n라벨르엘비의 리셋미(RESET美)는 한국 방문 전 상담부터 등록 의료기관 연결, 귀국 후 관리 일정까지 함께 설계합니다. 겨울 여행이라면 쓰고 있는 제품과 피부 고민을 미리 정리해 주세요. 상담이 한결 정확해집니다. 이 글은 일반 정보이며 진단이나 치료를 대신하지 않습니다. 피부 증상과 시술은 반드시 자격을 갖춘 의료 전문가와 상담하시기 바랍니다.",
+   "body_en": "December in Seoul is bright and cold. After a long flight and a night under the hotel heater, many visitors find their skin tight and flaking in the mirror. If you came to Korea for a dermatology consultation or treatment, that is the last thing you want. So if winter is the season that is hardest on skin, what should you take care of first?\n\n## Winter skin, in numbers\n\nWinter dryness is not just a feeling. According to Korea's Health Insurance Review and Assessment Service (HIRA), the number of people treated for dry skin (xerosis) in Korea rose from 31,107 in October 2025 to 42,937 in December, an increase of 38.0%. The busiest month of the year was February (44,109) and the quietest was August (25,376) (Kormedi, Nov 30).\n\nDermatologist Park Eun-sang of Model Dermatology told ELLE Korea that mid-December through January is when transepidermal water loss peaks. As lipids in the outer layer decline, the bonds between skin cells loosen, which can lead to tiny cracks, redness and rough texture.\n\n> The real winter problem is less \"no moisture\" than \"a weaker wall to hold it in.\"\n\n## Why the skin barrier struggles in winter\n\nThe outermost layer of skin, the stratum corneum, is often compared to a brick wall: skin cells are the bricks, and lipids such as ceramides, cholesterol and fatty acids are the mortar. Cold, dry air outside, heated air inside and hot showers all wear away that mortar, and water escapes more easily.\n\n- **Hot and cold all day:** Skin moves between icy wind and dry indoor heat.\n- **Hot water and over-cleansing:** That squeaky-clean feeling also washes away the skin's own lipids.\n- **Scrubbing off flakes:** Dermatologist Kwon Hyun-jung of Lee Im-seok Theme Dermatology warns that scrubbing away flaky skin can damage the barrier and lead to dermatitis (ELLE Korea).\n\n## Five habits to change today\n\nPut together, the advice of the American Academy of Dermatology (AAD) and Korean dermatologists comes down to this: wash less harshly, seal in moisture fast, and mind the air.\n\n- **Short, warm showers:** The AAD recommends 5 to 10 minutes in warm, not hot, water, then patting skin dry instead of rubbing.\n- **Moisturize while skin is damp:** Apply right after washing and again whenever skin feels dry, several times a day.\n- **Creams or ointments over lotions:** Choose fragrance-free products. Formulas that pair humectants such as glycerin with lipids such as ceramides can help.\n- **Watch indoor humidity:** Korean health reporting suggests keeping indoor humidity at 40 to 60% (Kormedi). Clean humidifiers regularly to prevent mold (AAD).\n- **Gloves and soft fabrics:** Keep cold air and rough knits off dry skin.\n\n## Reading the label: skincare is not treatment\n\nKorea has a functional cosmetics category for products that \"help relieve itching by restoring skin barrier function.\" When the Ministry of Food and Drug Safety (MFDS) revised the Cosmetics Act Enforcement Rule in August 2020, it removed the disease name \"atopic\" from this category because it could make products look like medicines (Medical World News). Products in this category must show their effect through human application tests, and MFDS publishes guidelines for those tests.\n\nStill, a functional cosmetic is a cosmetic. It can help with dryness and itching, but it does not treat xerosis or eczema. If itching keeps you awake, scratching breaks the skin, or consistent care does not help, see a dermatologist rather than switching products (AAD).\n\n## Visiting a Korean dermatologist in winter\n\nCiting data from the Korea Health Industry Development Institute, Financial News reported that 1,312,700 international patients visited dermatology clinics in Korea in 2025, 62.9% of all foreign patients. If your trip falls in winter, prepare a few things in advance.\n\n- **Tell your doctor first:** Share your usual skin condition and the products you use, especially retinoids or exfoliants.\n- **Aftercare follows your clinician:** When to cleanse or moisturize can differ by procedure, so follow the instructions you are given rather than guessing.\n- **Moisturize on the move:** Pack the moisturizer and lip balm you already trust for the dry cabin and hotel room.\n\n## Key takeaways\n\n- Dry-skin visits in Korea climb from autumn into winter; December 2025 was 38.0% higher than October.\n- The heart of winter dryness is a weakened skin barrier. Short warm showers, moisturizing damp skin and indoor humidity are the basics.\n- Barrier-repair functional cosmetics help; they are not a treatment.\n- If itching or cracking persists, see a dermatologist.\n\n## Working with La Belle LB\n\nLa Belle LB's RESET美 helps international visitors plan the whole journey, from a pre-trip consultation and connection to registered clinics in Korea to care after you return home. Traveling in winter? Note the products you use and your skin concerns before your consultation. It makes the conversation more precise. This article is general information and does not replace diagnosis or treatment. Always consult a qualified medical professional about skin symptoms and procedures.",
+   "seo": {
+    "title_ko": "겨울 피부장벽 관리법: 건조함·가려움 줄이는 5가지 습관",
+    "title_en": "Winter skin barrier care: 5 habits for dry, itchy skin",
+    "desc_ko": "피부건조증 진료는 12월에 10월보다 38% 많았습니다. 겨울 피부장벽이 약해지는 이유, 샤워·보습·습도 습관, 장벽 기능성화장품과 치료의 차이를 정리했습니다.",
+    "desc_en": "Dry-skin visits in Korea were 38% higher in December than October. Why the barrier weakens in winter, daily habits that help, and when to see a dermatologist.",
+    "keywords": [
+     "겨울 피부장벽",
+     "피부건조증",
+     "겨울 보습",
+     "경피 수분 손실",
+     "피부장벽 기능성화장품",
+     "가려움 개선 기능성",
+     "세라마이드",
+     "겨울 피부과",
+     "winter skin barrier",
+     "dry skin winter",
+     "xerosis",
+     "transepidermal water loss",
+     "ceramide moisturizer",
+     "dermatology Korea winter"
+    ]
+   },
+   "cta": "resetme",
+   "medical_review": true,
+   "sources": [
+    [
+     "코메디닷컴 · 겨울이면 나타나는 '뱀살', 하얀 각질⋯극복할 방법은 없나 (건강보험심사평가원 자료 인용, 2026-11-30)",
+     "https://kormedi.com/2914599/",
+     "2026-11-30"
+    ],
+    [
+     "엘르 코리아 · 겨울 피부장벽 관리 기사(모델로피부과 박은상 원장, 임이석테마피부과 권현정 원장 인터뷰) (2026-01-07)",
+     "https://www.elle.co.kr/article/1894825",
+     "2026-01-07"
+    ],
+    [
+     "얼루어 코리아 · 겨울철만 되면 흔들리는 피부 컨디션 되돌리는 확실한 비법 (2026-12-05)",
+     "https://www.allurekorea.com/2026/12/05/%ea%b2%a8%ec%9a%b8%ec%b2%a0%eb%a7%8c-%eb%90%98%eb%a9%b4-%ed%9d%94%eb%93%a4%eb%a6%ac%eb%8a%94-%ed%94%bc%eb%b6%80-%ec%bb%a8%eb%94%94%ec%85%98-%eb%90%98%eb%8f%8c%eb%a6%ac%eb%8a%94-%ed%99%95%ec%8b%a4/",
+     "2026-12-05"
+    ],
+    [
+     "American Academy of Dermatology · Dermatologists' top tips for relieving dry skin (2026-12-22 확인)",
+     "https://www.aad.org/public/diseases/a-z/dry-skin-self-care",
+     "2026-12-22"
+    ],
+    [
+     "메디컬월드뉴스 · 식약처 '화장품법 시행규칙' 개정…기능성화장품에 '아토피' 표현 제외 (2020-08-06)",
+     "https://medicalworldnews.co.kr/m/view.php?idx=1510936969",
+     "2020-08-06"
+    ],
+    [
+     "식품의약품안전처 · 피부장벽의 기능을 회복하여 가려움 등의 개선에 도움을 주는 화장품의 인체적용시험 가이드라인 (2024-12-09)",
+     "https://www.mfds.go.kr/brd/m_1060/view.do?seq=15573",
+     "2024-12-09"
+    ],
+    [
+     "파이낸셜뉴스 · K뷰티, 화장품 넘어 피부과로…외국인 피부과 환자 131만명 '역대 최대' (한국보건산업진흥원 자료 인용, 2026-12)",
+     "https://www.fnnews.com/news/202612020819434018",
+     "2026-12-02"
+    ]
+   ],
+   "cover_ai": false,
+   "written": "2026-12-22",
+   "cover": "nova/covers/2026-12-winter-skin-barrier.webp"
+  },
+  {
+   "id": "2026-12-hidden-steroid-creams",
+   "category": "skin",
+   "countries": [
+    "SG",
+    "US",
+    "KR"
+   ],
+   "read_min": 6,
+   "title_ko": "너무 빨리 좋아지는 크림을 의심하라: '무스테로이드' 라벨 뒤에 숨은 스테로이드",
+   "title_en": "When a cream works too fast: the steroids hiding behind \"steroid-free\" labels",
+   "summary_ko": "싱가포르 보건과학청이 '100% 허브·무스테로이드' 습진 크림에서 강력한 스테로이드 등 라벨에 없는 의약 성분 다섯 가지를 확인했습니다. 미국 연구와 홍콩 단속까지, 숨은 스테로이드가 왜 위험한지와 의심 신호, 이미 쓰고 있다면 해야 할 일을 정리했습니다.",
+   "summary_en": "Singapore's HSA found a potent steroid and four other undeclared medicines in an eczema cream sold as \"100% herbal\" and \"steroid-free.\" With a US study and a Hong Kong arrest pointing the same way, here is why hidden steroids are risky, the warning signs, and what to do if you already use such a cream.",
+   "key_points_ko": [
+    "HSA는 12월 4일 '100% 허브·무스테로이드·아기도 안전'을 내세운 습진 크림에서 클로베타솔 등 미표시 의약 성분 5종을 확인하고 회수를 지시했다",
+    "미국 JAMA Network Open 연구에서 선별한 온라인 피부 제품 18개 중 6개에 처방 전용 스테로이드가 있었다. 의도적으로 고른 표본으로 시장 전체 비율은 아니다",
+    "숨은 스테로이드는 피부가 얇아지는 문제와 금단 증상, 장기간 넓게 바르면 전신 부작용까지 부를 수 있고 아이들은 더 취약하다",
+    "너무 빠른 효과, '천연'과 '치료'를 함께 내세우는 문구, 비어 있는 표시 정보는 의심 신호다",
+    "이미 쓰고 있다면 갑자기 끊지 말고 제품을 들고 의사와 상의한다"
+   ],
+   "key_points_en": [
+    "On December 4, HSA found clobetasol and four other undeclared medicines in an eczema cream sold as \"100% herbal,\" \"steroid-free\" and baby-safe, and ordered a recall",
+    "A JAMA Network Open study found a prescription-only steroid in six of 18 selected online skin products. The sample was chosen on purpose and is not a market-wide rate",
+    "Hidden steroids can thin the skin and cause withdrawal symptoms, and long use over large areas can affect the whole body. Children are more vulnerable",
+    "Watch for very fast results, claims that mix \"natural\" with \"cure,\" and missing label details",
+    "If you already use such a cream, do not stop abruptly. Take it to a doctor"
+   ],
+   "body_ko": "아이 팔꿈치 안쪽의 습진이 며칠 만에 거짓말처럼 가라앉았다고 상상해 보세요. 병원 연고도 아니고, '100% 허브', '무스테로이드', '아기도 안심'이라고 적힌 크림을 발랐을 뿐입니다. 반가운 일 같지만 싱가포르 보건과학청(HSA)은 바로 이 지점을 경고 신호로 봅니다. 너무 빨리 좋아지는 크림에는 라벨에 적히지 않은 성분이 숨어 있을 수 있기 때문입니다.\n\n## '무스테로이드' 크림에서 나온 다섯 가지 약 성분\n\nHSA는 12월 4일, 습진 완화 크림 한 제품에서 라벨에 없는 의약 성분 다섯 가지를 확인했다고 발표했습니다. 강력한 스테로이드인 클로베타솔 프로피오네이트, 해열진통제 파라세타몰, 그리고 항진균제 세 가지(케토코나졸·미코나졸·테르비나핀)입니다.\n\n- **발견 계기:** 아이에게 쓴 뒤 유난히 빨리 좋아졌다는 보호자의 신고였습니다.\n- **표시 문구:** '100% 허브', '스테로이드 프리', '아기와 어른 모두 안전'에 더해 'HSA 승인 시험기관에서 검사했다'는 문구도 있었습니다. HSA는 상업 시험기관을 승인하지 않는다며 오해를 부르는 표현이라고 밝혔습니다.\n- **조치:** 판매 중단과 회수를 지시했고, 쇼피·틱톡숍 등 온라인 판매 목록도 내리도록 했습니다.\n\n## 싱가포르만의 일이 아니다\n\n같은 성분이 다른 나라에서도 반복해서 나옵니다.\n\n- **미국:** 하버드 의대·베스 이스라엘 디코니스 메디컬센터 연구진은 10월 JAMA Network Open에 습진·건선·피부염·색소 고민용으로 온라인에서 판매되는 일반 피부 제품 18개를 분석한 결과를 실었습니다. 6개에서 라벨에 없는 클로베타솔이 나왔고, 2개에서는 항진균제도 함께 검출됐습니다. 가장 높은 농도는 미국 식품의약국(FDA)이 허가한 처방 제품보다 9배 넘게 높았습니다(Healio). 다만 연구진은 문제 소지가 있는 제품을 찾으려고 고른 표본이어서, 미국 시장 전체의 비율로 볼 수는 없다고 밝혔습니다.\n- **홍콩:** 11월 17일에는 노점에서 클로베타솔과 항진균제가 숨은 연고 두 종을 판매한 혐의로 한 남성이 체포됐습니다(홍콩 정부).\n- **아이들의 피해:** HSA는 7월에도 '스테로이드 0'을 내세운 습진 크림을 쓴 12세 아이 등 소비자 3명의 이상 반응을 알렸습니다.\n\n> 스테로이드가 나쁜 것이 아닙니다. 모른 채, 처방 없이 쓰는 것이 문제입니다.\n\n## 왜 '숨은 스테로이드'가 위험한가\n\n스테로이드 연고는 습진과 건선 치료에 널리 쓰이는 중요한 약입니다. 의사가 부위와 기간, 세기를 정해 처방하면 효과적인 치료가 됩니다. 문제는 사용자가 그 사실을 모를 때 생깁니다.\n\n- **피부:** HSA에 따르면 피부가 얇아지고, 사용을 멈춘 뒤 화끈거림·붉음·가려움 같은 '국소 스테로이드 금단 증상'이 나타날 수 있습니다.\n- **몸 전체:** 넓은 부위에 오래 바르면 몸에 흡수돼 고혈압, 백내장, 근육·뼈 질환, 감염 위험 증가, 쿠싱 증후군으로 이어질 수 있습니다. 아이들은 더 취약합니다.\n- **얼굴:** 연구 책임자 유리 포포프 교수는 클로베타솔을 얼굴에 써서는 안 된다며, 처방 전용인 데는 이유가 있다고 말했습니다(Harvard Gazette).\n\n## 라벨에 없는 성분을 의심할 신호\n\n성분을 집에서 확인할 방법은 없습니다. 대신 다음 신호가 겹친다면 한 번 멈춰 보세요.\n\n- **효과가 너무 빠르다:** 며칠 만에 오래된 습진이나 색소가 확 달라졌다면 HSA가 말한 경고 신호일 수 있습니다.\n- **'천연'과 '치료'를 함께 말한다:** '100% 허브', '무스테로이드', '아기도 안전'과 함께 습진·건선을 낫게 한다고 강조합니다.\n- **근거처럼 보이는 문구:** '정부 승인 시험' 같은 표현은 출처를 따로 확인합니다.\n- **정보가 비어 있다:** 전성분, 제조·책임판매 회사, 제조번호, 판매 국가의 등록 정보가 없거나 외국어로만 적혀 있습니다.\n- **끊으면 더 심해진다:** 바르지 않으면 금세 더 나빠지는 일이 반복된다면 진료를 받아 보세요.\n\n## 이미 쓰고 있다면\n\n- **스스로 갑자기 끊지 않기:** HSA는 특히 아이의 경우, 갑자기 중단하면 원래 증상이 나빠지거나 금단 증상이 생길 수 있으니 먼저 의사와 상의하라고 권합니다.\n- **제품을 들고 진료받기:** 용기와 구매 기록을 그대로 챙겨 의사나 약사에게 보여 주세요. 진료실에서는 화장품도 '쓰는 약'처럼 알려야 합니다.\n- **신고하기:** 판매처와 해당 국가 규제기관에 알리세요. 한국에서는 1372 소비자상담센터에서 상담할 수 있습니다.\n\n## 화장품과 의약품의 경계\n\n한국 화장품법에서 식약처가 지정한 '사용할 수 없는 원료'를 쓴 화장품은 팔 수 없고, 의약품으로 오인되게 표시한 화장품도 판매가 금지됩니다. 화장품은 피부를 가꾸는 제품이지 습진을 치료하는 약이 아닙니다. 식약처는 해외직구 화장품 안전검사를 올해 1,200건 규모로 늘렸습니다(코스모닝). 해외 파트너라면 거래 전에 전성분과 시험성적서, 표시 문구를 함께 확인하는 것이 소비자와 브랜드를 함께 지키는 길입니다.\n\n## 한눈에 정리\n\n- 싱가포르 HSA는 '무스테로이드' 습진 크림에서 강력 스테로이드 등 라벨에 없는 의약 성분 5종을 확인했습니다.\n- 미국 연구에서는 선별한 온라인 피부 제품 18개 중 6개에서 처방 전용 스테로이드가 나왔습니다. 시장 전체 비율은 아닙니다.\n- 너무 빠른 효과, '천연+치료' 문구, 비어 있는 표시 정보가 겹치면 의심해 보세요.\n- 이미 쓰고 있다면 갑자기 끊지 말고, 제품을 들고 의사와 상의하세요.\n\n## 라벨르엘비와 함께\n\n라벨르엘비는 한국을 찾는 해외 고객에게 등록 의료기관의 피부과 상담을 연결하고, 출국 전후 관리 일정을 함께 설계합니다. 쓰고 있는 제품과 피부 고민을 정리해 오시면 상담이 한결 정확해집니다. 이 글은 일반 정보이며 진단이나 치료를 대신하지 않습니다. 피부 증상과 약 사용은 반드시 자격을 갖춘 의료 전문가와 상담하시기 바랍니다.",
+   "body_en": "Imagine the eczema in the crease of a child's elbow fading within days. No prescription ointment, just a cream labeled \"100% herbal,\" \"steroid-free\" and \"baby-safe.\" It sounds like good news. Singapore's Health Sciences Authority (HSA) sees it as a warning sign. A cream that works too fast may contain something the label doesn't mention.\n\n## Five medicines in a \"steroid-free\" cream\n\nOn December 4, HSA said it had found five undeclared medicinal ingredients in an eczema relief cream: the potent steroid clobetasol propionate, the painkiller paracetamol, and three antifungals (ketoconazole, miconazole and terbinafine).\n\n- **How it was found:** A parent reported unusually rapid relief after using the cream on a child.\n- **What the label said:** \"100% herbal,\" \"steroid-free\" and \"Baby & Adult Safe,\" plus a line saying it was tested by \"HSA approved labs.\" HSA called that misleading, because it does not approve commercial labs for such testing.\n- **What happened next:** HSA ordered the company to stop sales and recall the product, and told online platforms, including Shopee and TikTok Shop, to remove listings.\n\n## Not just a Singapore problem\n\nThe same ingredient keeps turning up elsewhere.\n\n- **United States:** In October, researchers from Harvard Medical School and Beth Israel Deaconess Medical Center reported in JAMA Network Open on 18 over-the-counter skin products sold online for eczema, psoriasis, dermatitis or hyperpigmentation. Six contained undeclared clobetasol, and two also contained an antifungal. The highest concentration was more than nine times that of FDA-approved prescription products (Healio). The researchers stress that they chose products likely to be problematic, so the result does not reflect the US market as a whole.\n- **Hong Kong:** On November 17, a man was arrested for allegedly selling two ointments with hidden clobetasol and antifungals from a street stall (Hong Kong government).\n- **Children:** In July, HSA reported adverse effects in three consumers, including a 12-year-old who had used an eczema cream marketed as containing \"0 steroid.\"\n\n> Steroids are not the villain. Using them unknowingly, without a prescription, is the problem.\n\n## Why a hidden steroid is risky\n\nTopical steroids are important medicines for eczema and psoriasis. Prescribed with the right strength, area and duration, they work well. The trouble starts when users do not know what they are applying.\n\n- **On the skin:** HSA lists skin thinning and topical steroid withdrawal, with burning, redness and itching after stopping.\n- **In the body:** Used over large areas or for a long time, steroids can be absorbed and lead to high blood pressure, cataracts, muscle and bone problems, a higher risk of infection, and Cushing's syndrome. Children are more vulnerable.\n- **On the face:** The study's senior author, Yury Popov, says clobetasol should never be used on the face, and that it is \"prescription-only for a reason\" (Harvard Gazette).\n\n## Signs that a cream may hold more than it says\n\nYou cannot test a cream at home. But when several of these signs appear together, pause.\n\n- **It works too fast:** Long-standing eczema or dark patches change dramatically within days, the signal HSA flagged.\n- **It promises nature and a cure:** \"100% herbal,\" \"steroid-free\" and \"safe for babies,\" paired with claims to clear eczema or psoriasis.\n- **It borrows authority:** Phrases such as \"government-approved testing\" deserve a second check.\n- **The details are missing:** No full ingredient list, no company or batch number, no local registration, or labels only in a foreign language.\n- **It gets worse when you stop:** If skin flares quickly every time you skip it, see a doctor.\n\n## If you are already using one\n\n- **Do not stop abruptly on your own:** HSA advises, especially for children, that stopping suddenly can worsen the condition or cause withdrawal symptoms. Talk to a doctor first.\n- **Bring the product to your appointment:** Take the container and your order details to a doctor or pharmacist, and mention skincare as you would a medicine.\n- **Report it:** Tell the seller and your local regulator. In Korea, the 1372 Consumer Counseling Center can advise you.\n\n## Where cosmetics end and medicines begin\n\nUnder Korea's Cosmetics Act, cosmetics made with ingredients that the Ministry of Food and Drug Safety (MFDS) bars from cosmetics cannot be sold, and neither can cosmetics labeled in a way that could be mistaken for medicines. A cosmetic cares for skin. It does not treat eczema. This year MFDS expanded its safety testing of cosmetics bought from overseas sites to about 1,200 products (Cosmorning). For partners importing skincare, checking the full ingredient list, test reports and label claims before trading protects both shoppers and brands.\n\n## Key takeaways\n\n- HSA found a potent steroid and four other undeclared medicines in a \"steroid-free\" eczema cream.\n- A US study found a prescription-only steroid in six of 18 selected online skin products. That is not a market-wide rate.\n- Be wary when fast results, \"natural cure\" claims and missing label details come together.\n- If you are already using such a product, do not stop abruptly. Take it to a doctor.\n\n## Working with La Belle LB\n\nLa Belle LB connects international visitors with dermatology consultations at registered clinics in Korea and helps plan care before and after the trip. Bring a list of the products you use and your skin concerns, and the consultation will be more precise. This article is general information and does not replace diagnosis or treatment. Always consult a qualified medical professional about skin symptoms and medicines.",
+   "seo": {
+    "title_ko": "숨은 스테로이드 크림 구별법: 무스테로이드 습진 크림 주의",
+    "title_en": "Hidden steroids in \"steroid-free\" creams: warning signs",
+    "desc_ko": "싱가포르 HSA가 '무스테로이드' 습진 크림에서 강력한 스테로이드를 찾아냈습니다. 숨은 스테로이드의 위험, 의심 신호, 이미 쓰고 있을 때 해야 할 일을 정리했습니다.",
+    "desc_en": "Singapore's HSA found a potent steroid in a \"steroid-free\" eczema cream. The risks of hidden steroids, warning signs, and what to do if you use one.",
+    "keywords": [
+     "숨은 스테로이드",
+     "무스테로이드 크림",
+     "습진 크림 스테로이드",
+     "클로베타솔",
+     "스테로이드 금단 증상",
+     "화장품 의약품 구분",
+     "해외직구 화장품 안전",
+     "hidden steroids in creams",
+     "steroid-free eczema cream",
+     "clobetasol propionate",
+     "topical steroid withdrawal",
+     "HSA warning",
+     "undeclared ingredients skincare"
+    ]
+   },
+   "cta": "clinic",
+   "medical_review": true,
+   "sources": [
+    [
+     "HSA · HSA Warns Against “CI Labs Eczema Relief Cream”: Found to Contain a Potent Steroid and Four Other Undeclared Medicinal Ingredients (2026-12-04)",
+     "https://www.hsa.gov.sg/announcements/hsa-warns-against-ci-labs-eczema-relief-cream/",
+     "2026-12-04"
+    ],
+    [
+     "Harvard Gazette · What you don't know might hurt you when it comes to skin-care products (2026-11)",
+     "https://news.harvard.edu/gazette/story/2026/11/what-you-dont-know-might-hurt-you-when-it-comes-to-skin-care-products/",
+     "2026-11-25"
+    ],
+    [
+     "Healio · Select over-the-counter skin products contain undisclosed, prescription-strength steroid (2026-10-20)",
+     "https://www.healio.com/news/dermatology/20261020/select-overthecounter-skin-products-contain-undisclosed-prescriptionstrength-steroid",
+     "2026-10-20"
+    ],
+    [
+     "U.S. Pharmacist · Undeclared Steroids Found in Selected Online OTC Skin Products (2026-10-23)",
+     "https://www.uspharmacist.com/article/undeclared-steroids-found-in-selected-online-otc-skin-products",
+     "2026-10-23"
+    ],
+    [
+     "Dermatology Times · Journal Digest: October 14, 2026",
+     "https://www.dermatologytimes.com/view/journal-digest-october-14-2026",
+     "2026-10-14"
+    ],
+    [
+     "Hong Kong Government (GovHK) · Man arrested for suspected illegal sale and possession of topical products containing undeclared controlled ingredients (2026-11-17)",
+     "https://www.info.gov.hk/gia/general/202611/17/P2026111700496.htm",
+     "2026-11-17"
+    ],
+    [
+     "HSA · 3 consumers including a 12-year-old experienced adverse effects (2026-07-23)",
+     "https://www.hsa.gov.sg/announcements/3-consumers-including-a-12-year-old-adverse-effects/",
+     "2026-07-23"
+    ],
+    [
+     "HSA · Skin products from dubious or unknown sources can cause serious adverse effects (2026-05-29)",
+     "https://www.hsa.gov.sg/announcements/skin-products-from-dubious-or-unknown-sources-can-cause-serious-adverse-effects/",
+     "2026-05-29"
+    ],
+    [
+     "찾기쉬운 생활법령정보 · 화장품 제조·수입·판매 등의 금지 (2026-12-20 확인)",
+     "https://www.easylaw.go.kr/CSA/template/hwp/csm/1301/5-1-1-7/parsed/content.view.html",
+     "2026"
+    ],
+    [
+     "코스모닝 · 식약처·지재처·관세청, 해외직구 위조 의심 화장품 안전검사 (2026-05-12)",
+     "https://cosmorning.com/mobile/article.html?no=52761",
+     "2026-05-12"
+    ]
+   ],
+   "cover_ai": false,
+   "written": "2026-12-20",
+   "cover": "nova/covers/2026-12-hidden-steroid-creams.webp"
+  },
+  {
+   "id": "2026-12-kbeauty-market-entry-rules",
+   "category": "kbeauty",
+   "countries": [
+    "KR",
+    "US",
+    "CA",
+    "AE",
+    "SG"
+   ],
+   "read_min": 7,
+   "title_ko": "K-뷰티, 이제 제품보다 서류가 먼저다: 브라질·인도네시아·베트남·중국에서 바뀌는 규칙",
+   "title_en": "K-beauty's next hurdle is paperwork: the rules changing in Brazil, Indonesia, Vietnam and China",
+   "summary_ko": "식약처가 12월 15일 브라질·인도네시아·베트남·중국과의 규제 협의 성과를 공개했습니다. 할랄 의무화 유예, 시험성적서 제출 삭제, 독성시험 자료 조건부 면제가 실제로 무엇을 뜻하는지, 그리고 해외 파트너가 첫 주문 전에 확인할 여섯 가지를 정리했습니다.",
+   "summary_en": "On December 15, Korea's MFDS set out what it has gained from talks with regulators in Brazil, Indonesia, Vietnam and China. Here is what the halal delay, lighter test paperwork and conditional toxicology waivers really mean, and six things partners should settle before a first order.",
+   "key_points_ko": [
+    "2026년 1~11월 한국 화장품 수출은 131억 6천만 달러로 27.0% 늘어 지난해 연간 실적(114억 2천만 달러)을 넘었다(식약처, 12월 15일)",
+    "인도네시아 화장품 할랄 인증 의무화는 2028년 10월 18일로 2년 미뤄졌다. 취소가 아니라 준비 기간이다",
+    "식약처에 따르면 내년 1월 시행 예정인 베트남 시행령에서 시험성적서 제출 의무가 빠진다. 확정 조문은 출하 전에 확인해야 한다",
+    "중국의 독성시험 자료 면제는 품목이 정해져 있고, 정부 발급 GMP 증명과 안전성 평가가 필요하다",
+    "브라질은 해외 기업이 직접 신청할 수 없어, 영업 허가를 가진 현지 법인이 먼저 필요하다(ANVISA)"
+   ],
+   "key_points_en": [
+    "Korean cosmetics exports reached $13.16 billion in January to November 2026, up 27.0% and above the 2025 full-year total of $11.42 billion (MFDS, Dec 15)",
+    "Indonesia's halal mandate for cosmetics has moved two years to October 18, 2028. It is a buffer, not a cancellation",
+    "MFDS says Vietnam's decree, due in January 2027, drops test reports at notification. Check the enacted text before shipping",
+    "China's toxicology waiver covers specific products and requires a government-issued GMP certificate and a safety assessment",
+    "Foreign companies cannot apply directly in Brazil, so an authorized local company comes first (ANVISA)"
+   ],
+   "body_ko": "두바이의 유통사, 상파울루의 편집숍, 자카르타의 온라인몰. K-뷰티를 들여오려는 파트너라면 제품이 마음에 들어도 계약 전에 한 번 멈추게 됩니다. \"이 제품, 우리 나라에서 바로 팔 수 있나요?\" 이 질문에는 취향이 아니라 서류로 답해야 합니다. 같은 세럼이라도 어떤 나라에서는 신고로, 어떤 나라에서는 허가로 시작합니다. 연말을 앞두고 그 규칙이 여러 나라에서 동시에 바뀌고 있습니다.\n\n## 수출은 최대, 다음 관문은 '규제'\n\n식품의약품안전처는 12월 15일, 브라질·인도네시아·베트남·중국 규제당국과 협의해 얻은 성과를 공개했습니다. 배경에는 빠르게 커진 시장이 있습니다.\n\n- **2025년:** 한국 화장품 수출액은 114억 2천만 달러로, 프랑스에 이어 세계 2위였습니다.\n- **2026년 1~11월:** 131억 6천만 달러로 1년 전보다 27.0% 늘어, 이미 지난해 연간 실적을 넘었습니다(파이낸스스코프).\n- **브라질:** 같은 기간 수출액이 1억 달러로 100% 증가했습니다(연합뉴스).\n\n오유경 식약처장은 비관세장벽은 기업이 혼자 넘기 어렵다고 강조했습니다. 좋은 제품을 만드는 일과 그 제품을 합법적으로 진열하는 일은 서로 다른 능력이라는 뜻이기도 합니다.\n\n## 네 나라에서 달라지는 것\n\n**인도네시아: 할랄 의무화, 2년의 시간**\n\n올해 10월로 예정됐던 화장품 할랄 인증 의무화가 2028년 10월로 미뤄졌습니다. 유예 기간은 10월 17일까지, 의무 적용은 18일부터입니다. 다만 규제 컨설팅사 CIRS는 이를 취소가 아닌 준비 기간으로 설명합니다. 금지 원료로 만든 제품에는 '비할랄' 표시 의무가 따로 있고, 이 표시가 인증을 받지 않은 제품의 대안이 되는 것도 아닙니다(ChemLinked).\n\n**베트남: 서류는 줄고, 사후 관리는 촘촘하게**\n\n식약처는 내년 1월 시행 예정인 화장품 관리 시행령에 한국 측 건의 6건이 반영됐다고 밝혔습니다. 제품 신고 때 시험성적서를 내는 의무와, 유통 후 30일 안에 시험기관 검사를 받는 의무가 빠진 것이 대표적입니다. 한편 10월 공개된 초안에는 제품을 위험도에 따라 세 그룹으로 나눠 시판 후 점검하는 내용이 담겼습니다(ChemLinked). 이 글을 쓰는 시점에 최종 공포문은 확인하지 못했으므로, 출하 전에 확정된 조문을 꼭 확인해야 합니다.\n\n**중국: 독성시험 자료 면제, 단 조건부**\n\n7월 29일 시행된 공고로 독성시험 자료 제출을 면제받을 수 있는 품목이 넓어졌습니다. 파마 제품, 비산화 염모제, 물리적으로 가리는 방식의 미백 제품, 새 원료를 쓴 일반 화장품(어린이용 제외)이 대상입니다. 정부 기관이 발급한 제조·품질관리(GMP) 증명과 안전성 평가가 모두 필요하고, 자외선 차단제 등은 대상이 아닙니다(REACH24H).\n\n**브라질: 문은 넓어졌지만, 현지 책임 회사가 먼저**\n\n올해 2월 양국 규제당국이 협력 양해각서를 맺었고, 내년 2월에는 민관 합동 지원단이 상파울루를 찾습니다. 그러나 기본 규칙은 그대로입니다. 브라질 위생감시청(ANVISA)에 따르면 해외 기업은 직접 신청할 수 없고, 영업 허가(AFE)를 가진 브라질 법인이 제품의 책임자가 됩니다. 자외선 차단제와 모발 스트레이트 제품 등은 사전 허가, 그 밖의 많은 화장품은 온라인 신고 대상입니다.\n\n> 규제 완화는 '그냥 팔아도 된다'는 신호가 아니라, '준비한 쪽이 먼저 들어간다'는 신호입니다.\n\n## 익숙한 시장도 다시 확인할 때\n\n- **캐나다:** 8월 1일부터 새로 출시하는 화장품은 향 알레르겐 81종을 기준 농도가 넘으면 성분표에 표시해야 합니다. 기존 제품은 2028년 8월 1일까지입니다. 필수 표시 사항은 영어와 프랑스어로 적습니다(캐나다 보건부).\n- **미국:** 제조 시설은 식품의약국(FDA)에 등록하고 2년마다 갱신합니다. 제품 목록은 해마다 업데이트하며, 해외 시설은 미국 내 대리인을 지정해야 합니다. 일부 소규모 업체에는 예외가 있습니다.\n- **UAE:** 통관을 위한 적합성 인증(CoC)을 받은 뒤, 판매할 토후국의 지자체에 제품을 등록합니다. 두바이 등록은 5년간 유효합니다(ChemLinked).\n- **싱가포르:** 화장품 신고가 곧 정부의 승인은 아니라고 보건과학청(HSA)은 분명히 밝힙니다. 신고 번호를 '정부 인증'처럼 광고해서는 안 되는 이유입니다.\n\n## 첫 주문 전에 맞춰 볼 여섯 가지\n\n- **품목 분류:** 우리 나라에서는 화장품인데 현지에서는 의약품이나 허가 품목이 아닌지 확인합니다. 자외선 차단제와 미백 제품은 특히 꼼꼼히 봅니다.\n- **현지 책임자:** 수입사, 책임 회사, 대리인 중 누가 필요한지, 계약이 끝나면 등록 권리가 누구에게 남는지 정합니다.\n- **전성분과 원료 출처:** 배합 금지 성분, 향 알레르겐, 동물 유래 원료를 한 장의 표로 정리합니다.\n- **증명 서류:** 자유판매증명서, GMP 증명, 시험성적서, 안전성 평가 자료의 발급 기관과 유효 기간을 확인합니다.\n- **라벨과 광고 문구:** 현지 언어 표시를 갖추고, '치료', '재생'처럼 의약품으로 읽힐 표현은 덜어 냅니다.\n- **시행일:** 발표일과 시행일, 기존 재고의 유예 기간을 따로 적어 둡니다.\n\n순서도 중요합니다. 포장을 대량 인쇄한 뒤에 규정을 확인하면 라벨을 다시 만들어야 할 수 있습니다. 시장을 정하고, 분류와 서류를 확인하고, 그다음에 포장과 수량을 정하는 편이 안전합니다.\n\n## 한눈에 정리\n\n- 올해 1~11월 한국 화장품 수출은 131억 6천만 달러로 이미 지난해 연간 실적을 넘었습니다.\n- 인도네시아 할랄 의무화는 2028년 10월로 미뤄졌지만 사라진 것은 아닙니다.\n- 베트남은 확정 조문을, 중국은 면제 조건을, 브라질은 현지 책임 회사를 먼저 확인하세요.\n- 시장 → 분류 → 서류 → 라벨 → 수량의 순서로 준비하면 다시 하는 일을 줄일 수 있습니다.\n\n## 라벨르엘비와 함께\n\n라벨르엘비는 K-뷰티 브랜드와 해외 유통 파트너를 잇는 협업 상담을 진행합니다. 관심 있는 제품군과 판매 국가를 알려 주시면, 거래 전에 확인할 항목부터 함께 정리해 드립니다. 이 글은 2026년 12월 17일 기준의 일반 정보이며 법률 자문이 아닙니다. 규정은 바뀔 수 있으므로 최종 판단은 해당 국가의 규제당국과 인허가 전문가에게 확인하시기 바랍니다.",
+   "body_en": "A distributor in Dubai, a concept store in São Paulo, an online mall in Jakarta. Any of them may love a Korean product and still have to pause before signing. The question is simple: \"Can we actually sell this here?\" The answer comes in documents, not in taste. The same serum may need only a notification in one country and prior approval in another. And as the year ends, the rules are shifting in several markets at once.\n\n## Record exports, and a new gatekeeper\n\nOn December 15, Korea's Ministry of Food and Drug Safety (MFDS) set out what it has gained from talks with regulators in Brazil, Indonesia, Vietnam and China. The backdrop is a market that has grown fast.\n\n- **2025:** Korean cosmetics exports reached $11.42 billion, second in the world after France.\n- **January to November 2026:** Exports hit $13.16 billion, up 27.0% on the year and already past the 2025 full-year total (Finance Scope).\n- **Brazil:** Over the same period, exports doubled to $100 million (Yonhap).\n\nMFDS Minister Oh Yu-kyoung stressed that companies can hardly clear non-tariff barriers on their own. Put another way, making a good product and getting it legally onto a shelf are two different skills.\n\n## What is changing in four markets\n\n**Indonesia: two more years on halal**\n\nMandatory halal certification for cosmetics, due this October, has moved to October 2028. The transition runs through October 17, and the obligation applies from October 18. The regulatory consultancy CIRS describes this as a buffer, not a cancellation. Products made with prohibited materials face a separate \"non-halal\" labeling duty, and that label is not a shortcut for products that simply lack certification (ChemLinked).\n\n**Vietnam: less paperwork up front, closer checks later**\n\nMFDS says six Korean proposals were reflected in Vietnam's cosmetics decree, which is due to take effect in January 2027. Among them, companies would no longer have to submit test reports at notification or have products tested within 30 days of distribution. At the same time, the draft released in October sorts products into three risk groups for post-market checks (ChemLinked). We could not confirm a final published text at the time of writing, so check the enacted wording before you ship.\n\n**China: toxicology data waived, with conditions**\n\nA notice in force since July 29 widened the range of products that may skip toxicology test reports. It covers perming products, non-oxidative hair dyes, whitening products that work only by physically covering the skin, and general cosmetics with new ingredients, except those for children. Both a GMP certificate issued by a government authority and a sufficient safety assessment are required. Sunscreens are among the products left out (REACH24H).\n\n**Brazil: a wider door, but a local company comes first**\n\nThe two regulators signed a cooperation memorandum in February, and a public-private Korean delegation heads to São Paulo in February 2027. The basics have not changed. According to Brazil's regulator ANVISA, foreign companies cannot apply directly. A Brazilian company holding an operating authorization (AFE) must act as the responsible party. Sunscreens and hair straighteners, among others, need prior approval, while many other cosmetics go through online notification.\n\n> Easier rules do not mean \"go ahead and sell.\" They mean the prepared get in first.\n\n## Familiar markets deserve a second look\n\n- **Canada:** Since August 1, newly launched cosmetics must list 81 fragrance allergens when they exceed set thresholds. Products already on the market have until August 1, 2028. Mandatory label information must appear in English and French (Health Canada).\n- **United States:** Manufacturing facilities register with the FDA and renew every two years, product listings are updated annually, and foreign facilities must name a US agent. Some small businesses are exempt.\n- **UAE:** After obtaining a Certificate of Conformity for customs clearance, products are registered with the municipality of each emirate where they will be sold. Registration in Dubai is valid for five years (ChemLinked).\n- **Singapore:** The Health Sciences Authority (HSA) is clear that notifying a cosmetic does not mean HSA has approved it. A notification number should never be advertised as a government endorsement.\n\n## Six things to settle before the first order\n\n- **Classification:** A cosmetic at home may be a drug or an approval-only product elsewhere. Look especially closely at sunscreens and whitening products.\n- **The local responsible party:** Decide whether you need an importer, a responsible company or an agent, and who keeps the registration if the contract ends.\n- **Full ingredients and their origin:** Put restricted substances, fragrance allergens and animal-derived materials in a single table.\n- **Certificates:** Check who issues the free sale certificate, GMP proof, test reports and safety assessment, and when each expires.\n- **Labels and claims:** Prepare local-language labels and remove words such as \"treat\" or \"regenerate\" that can read as drug claims.\n- **Effective dates:** Record the announcement date, the effective date and any grace period for existing stock separately.\n\nOrder matters too. Check the rules after a large print run and you may be remaking every label. Choose the market, confirm classification and documents, and only then settle packaging and quantities.\n\n## Key takeaways\n\n- Korean cosmetics exports reached $13.16 billion in January to November, already above the 2025 full-year total.\n- Indonesia's halal mandate has moved to October 2028. It has not gone away.\n- Check the enacted text in Vietnam, the exemption conditions in China and the local responsible company in Brazil.\n- Market, classification, documents, label, quantity: working in that order helps you avoid redoing things.\n\n## Working with La Belle LB\n\nLa Belle LB connects K-beauty brands with distribution partners abroad. Tell us which products and markets interest you, and we will start by mapping what to check before you trade. This article is general information as of December 17, 2026, not legal advice. Rules change, so confirm final decisions with the regulator in your market and a qualified regulatory specialist.",
+   "seo": {
+    "title_ko": "K-뷰티 수출 규제 2026: 브라질·인도네시아·베트남·중국 체크리스트",
+    "title_en": "K-beauty import rules 2026: Brazil, Indonesia, Vietnam, China",
+    "desc_ko": "인도네시아 할랄 의무화 2028년 유예, 베트남 시험성적서 삭제, 중국 독성시험 조건부 면제, 브라질 현지 법인 요건까지. K-뷰티 첫 주문 전 확인할 여섯 가지를 정리했습니다.",
+    "desc_en": "Indonesia's halal delay, Vietnam's lighter paperwork, China's conditional waiver, Brazil's local company rule, and six checks before a first order.",
+    "keywords": [
+     "K-뷰티 수출 규제",
+     "화장품 해외 인허가",
+     "인도네시아 할랄 화장품 2028",
+     "베트남 화장품 시행령",
+     "중국 화장품 독성시험 면제",
+     "브라질 ANVISA 화장품",
+     "캐나다 향 알레르겐 표시",
+     "K-beauty import requirements",
+     "halal cosmetics Indonesia 2028",
+     "ANVISA cosmetics",
+     "K-beauty distributor",
+     "K-beauty UAE registration"
+    ]
+   },
+   "cta": "partnership",
+   "medical_review": false,
+   "sources": [
+    [
+     "식품의약품안전처(KDI 경제교육·정보센터) · 식약처 규제외교, K-뷰티 수출길 넓혔다 (2026-12-15)",
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=291376&topic=P",
+     "2026-12-15"
+    ],
+    [
+     "연합뉴스(한민족센터) · 서류 간소화·할랄 인증표시 2년 유예로 수출기업 부담 완화 (2026-12-15)",
+     "https://www.koreancenter.or.kr/news/articleView.html?idxno=1454324",
+     "2026-12-15"
+    ],
+    [
+     "파이낸스스코프 · 식약처, 브라질·인도네시아·베트남·중국 등 K-뷰티 글로벌 시장 공략 적극 지원 (2026-12-15)",
+     "https://www.finance-scope.com/article/view/scp202612150012",
+     "2026-12-15"
+    ],
+    [
+     "뉴스서울 · 식약처 규제외교 K-뷰티 수출길 넓혔다 (2026-12-15)",
+     "https://newsseoul.co.kr/news/view/1065590417106291",
+     "2026-12-15"
+    ],
+    [
+     "Personal Care Insights · How South Korea uses regulatory diplomacy to give K-beauty a competitive edge (2026-12-15)",
+     "https://personalcareinsights.com/news/k-beauty-exports-regulatory-diplomacy.html",
+     "2026-12-15"
+    ],
+    [
+     "CIRS Group · Indonesia Extends Halal Certification Deadline to October 2028 (2026-10-20)",
+     "https://www.cirs-group.com/en/cosmetics/indonesia-announces-extension-of-mandatory-halal-certification-transition-period-cosmetics-and-other-categories-postponed-to-october-2028",
+     "2026-10-20"
+    ],
+    [
+     "ChemLinked · Indonesia's Halal Regulation for Cosmetics (2026-11-20 업데이트)",
+     "https://cosmetic.chemlinked.com/cosmepedia/indonesias-halal-regulation-for-cosmetics",
+     "2026-11-20"
+    ],
+    [
+     "ChemLinked · Vietnam's Draft Cosmetic Decree: Key Shifts (2026-10-12)",
+     "https://cosmetic.chemlinked.com/news/cosmetic-news/vietnams-draft-cosmetic-decree-key-shifts-in-risk-classification-notifications-and-pif-timelines",
+     "2026-10-12"
+    ],
+    [
+     "REACH24H · Do Imported Cosmetics Need Animal Testing in China? 2026 Exemption Rules Explained (2026-11-20 업데이트)",
+     "https://en.reach24h.com/news/insights/cosmetic/china-cosmetics-animal-testing-exemption-2026",
+     "2026-11-20"
+    ],
+    [
+     "ANVISA · Personal Hygiene Products, Cosmetics and Fragrances (2026-12-17 확인)",
+     "https://www.gov.br/anvisa/en/regulation-of-products/personal-hygiene-products-cosmetics-and-fragrances",
+     "2026"
+    ],
+    [
+     "Health Canada · Cosmetic advertising, labelling and ingredients (2026-12-17 확인)",
+     "https://www.canada.ca/en/health-canada/services/cosmetics/cosmetic-advertising-labelling-ingredients.html",
+     "2026"
+    ],
+    [
+     "U.S. FDA · Registration & Listing of Cosmetic Product Facilities and Products (2026-12-17 확인)",
+     "https://www.fda.gov/cosmetics/registration-listing-cosmetic-product-facilities-and-products",
+     "2026-02-11"
+    ],
+    [
+     "The National Law Review · How MoCRA Is Reshaping FDA Oversight of Cosmetics in 2026 (2026-05-01)",
+     "https://natlawreview.com/article/how-mocra-reshaping-fda-oversight-cosmetics-2026",
+     "2026-05-01"
+    ],
+    [
+     "ChemLinked · United Arab Emirates (UAE) Cosmetic Regulation (2026-08-18 업데이트)",
+     "https://cosmetic.chemlinked.com/cosmepedia/united-arab-emirates-uae-cosmetic-regulation",
+     "2026-08-18"
+    ],
+    [
+     "HSA · HSA Tests Product Samples of Medicube PDRN Pink Collagen Capsule Cream (2026-08-28)",
+     "https://www.hsa.gov.sg/announcements/hsa-tests-product-samples-of-medicube-pdrn-pink-collagen-capsule-cream-for-presence-of-sudan-red-dyes/",
+     "2026-08-28"
+    ]
+   ],
+   "cover_ai": false,
+   "written": "2026-12-17",
+   "cover": "nova/covers/2026-12-kbeauty-market-entry-rules.webp"
+  },
+  {
+   "id": "2026-12-authentic-kbeauty-check",
+   "category": "kbeauty",
+   "countries": [
+    "KR",
+    "AE",
+    "US",
+    "SG",
+    "CA",
+    "AU",
+    "MN"
+   ],
+   "read_min": 6,
+   "title_ko": "내 K-뷰티는 정품일까: 올해 위조 판매글 6만 1천 건 차단, 사기 전 확인할 것",
+   "title_en": "Is your K-beauty real? 61,000 fake listings blocked this year, and what to check before you buy",
+   "summary_ko": "지식재산처가 올해 10월까지 해외 온라인에서 K-뷰티 위조상품 판매글 6만 1천여 건을 차단하고, UAE에서 위조 화장품 8천여 점을 압수했다고 밝혔습니다. 위조품의 진짜 문제인 '알 수 없는 성분', 휴대폰으로 확인하는 국가인증상표, 구매 전후 체크리스트를 정리했습니다.",
+   "summary_en": "Korea's Ministry of Intellectual Property says it blocked more than 61,000 counterfeit K-beauty listings on overseas platforms through October and seized over 8,000 fake cosmetics in the UAE. Here is why unknown contents are the real problem, how Korea's new phone-scannable mark works, and what to check before and after you buy.",
+   "key_points_ko": [
+    "올해 10월까지 해외 온라인에서 차단된 K-뷰티 위조상품 판매글은 6만 1천여 건으로, 지난해 연간 3만 6천 건보다 약 71% 많다(지식재산처, 12월 9일)",
+    "UAE에서는 현지 수사당국과 네 차례 형사 단속을 벌여 위조 화장품 8천여 점을 압수했다",
+    "식약처가 압수한 위조 기능성화장품 12종을 검사한 결과 기능성 성분이 전혀 나오지 않았다(머니투데이, 9월 17일)",
+    "10월 시행된 'K-브랜드 정부인증제도'의 국가인증상표는 앱 없이 휴대폰 카메라로 정품을 확인할 수 있다. 다만 참여 제품에만 붙는다",
+    "외관만으로 판별하기는 어렵다. 공식 판매처에서 사고, 이상 반응이 있으면 사용을 멈추고 진료를 받는다"
+   ],
+   "key_points_en": [
+    "More than 61,000 counterfeit K-beauty listings were blocked on overseas platforms through October, about 71% more than the 36,000 in all of 2025 (Ministry of Intellectual Property, Dec 9)",
+    "In the UAE, four criminal raids with local investigators led to the seizure of more than 8,000 fake cosmetics",
+    "When Korea's MFDS tested 12 seized fake functional cosmetics, it found none of the functional ingredients (Money Today, Sept 17)",
+    "The national certification mark launched in October can be checked with a phone camera, no app needed, but it appears only on participating products",
+    "Looks alone rarely settle it. Buy from official sellers, and if your skin reacts, stop using the product and see a doctor"
+   ],
+   "body_ko": "온라인에서 늘 쓰던 한국 세럼이 절반 가까운 가격에 올라와 있습니다. 용기도, 로고도, 상세 페이지도 똑같아 보입니다. 장바구니에 담기 전, 한 가지 질문이 남습니다. 이 제품은 정말 그 브랜드가 만든 것일까요? K-뷰티의 인기가 커질수록 이 질문의 무게도 커지고 있습니다.\n\n## 6만 1천 건, 1년 사이 더 빨라진 위조\n\n지식재산처는 12월 9일, 올해 10월까지 해외 온라인 플랫폼에서 국내 뷰티 기업의 위조상품 판매글 6만 1천여 건을 차단했다고 밝혔습니다. 지난해 1년 동안 차단한 3만 6천 건보다 약 71% 많은 수치입니다.\n\n- **중동:** 아랍에미리트(UAE)에서는 현지 수사당국과 네 차례 형사 단속을 벌여 위조 화장품 8천여 점을 압수했습니다.\n- **동남아:** 앞서 공개된 올해 1~8월 자료에서는 차단된 위조 화장품 판매글의 56.6%가 동남아 지역에서 나왔습니다(헤럴드경제).\n- **한국도 예외가 아님:** 9월에는 중국산 위조 화장품과 건강기능식품 등 61종, 약 8만 3천 개를 국내 오픈마켓에서 정품처럼 판매한 일당이 적발됐습니다(머니투데이).\n\n판매글이 많이 차단됐다는 것은 단속이 강해졌다는 뜻이기도 합니다. 다만 소비자가 위조품과 마주칠 가능성이 그만큼 일상에 가까워졌다는 신호로 읽을 필요가 있습니다.\n\n## 진짜 문제는 '무엇이 들었는지 모른다'는 것\n\n위조 화장품은 돈만 아까운 문제가 아닙니다. 식품의약품안전처가 9월 사건에서 압수한 기능성화장품 12종을 검사했더니, 기능성 성분이 전혀 검출되지 않았습니다. 식약처는 이런 제품이 품질검사를 거치지 않아 기능과 안전성을 보장할 수 없다고 설명했습니다.\n\n해외 유명 브랜드를 베낀 위조품 조사 결과도 참고할 만합니다. 한국소비자원이 경찰이 압수한 위조 화장품 34개를 시험한 결과, 11개에서 기준을 넘는 유해물질이 나왔습니다. 위조 향수 6개에서는 메탄올이, 핸드크림 3개에서는 해당 제품에 쓸 수 없는 보존제 CMIT·MIT가 검출됐습니다(토요경제). K-뷰티 위조품을 조사한 결과는 아니지만, 제조 과정을 알 수 없는 제품의 위험을 보여 줍니다.\n\n> 정품 확인은 브랜드를 위한 일이기 전에, 내 피부에 닿는 것을 아는 일입니다.\n\n## 휴대폰으로 확인하는 '국가인증상표'\n\n새로운 확인 수단도 생겼습니다. 10월 7일 시행된 'K-브랜드 정부인증제도'입니다. 정부가 직접 상표권자가 되어 국가인증상표를 해외에 등록하고, 참여 기업이 이를 제품에 붙이는 방식입니다.\n\n- **확인 방법:** 별도 앱 없이 휴대폰 카메라로 인증상표를 비추면 정품 여부를 확인할 수 있습니다.\n- **참여 현황:** 11월 17일 기준 81개 기업이 참여를 신청했습니다.\n- **앞으로:** 내년부터는 국내 판매 제품까지 적용을 넓힐 계획입니다.\n\n기억할 점이 있습니다. 이 표시는 참여 기업의 제품에만 붙습니다. 표시가 없다고 위조품이라는 뜻은 아니며, 효능이나 품질 등급을 보증하는 표시도 아닙니다.\n\n## 사기 전, 받은 뒤 체크리스트\n\n위조 수법이 정교해져 겉모습만으로 구분하기는 쉽지 않습니다. 한 가지 단서보다 여러 단서를 함께 보는 편이 안전합니다.\n\n**사기 전**\n\n- **판매자 이름 보기:** 플랫폼 이름이 아니라 실제 판매자가 누구인지 확인하고, 브랜드 공식 누리집이 안내하는 판매처인지 대조하세요.\n- **지나친 할인 의심하기:** 가격이 낮다고 모두 위조는 아니지만, 시세와 차이가 크거나 타임 세일로 결제를 재촉한다면 한 번 더 확인하세요.\n\n**받은 뒤**\n\n- **표기 살피기:** 한글 오탈자, 책임판매업자 이름, 제조번호와 사용기한 표기를 확인하세요. 9월 적발품에서는 잘못 인쇄된 업체명과 생산 기록이 없는 제조번호가 나왔습니다(CIRS).\n- **제형 비교하기:** 이전에 쓰던 정품과 향, 색, 질감이 뚜렷이 다르면 사용을 미루세요.\n- **의심되면 멈추고 남기기:** 제품 사진과 주문 내역을 보관하고 브랜드 고객센터에 문의하세요. 한국에서는 1372 소비자상담센터에서 상담할 수 있습니다.\n- **피부가 반응하면 진료부터:** 따가움이나 발진이 생기면 바로 사용을 중단하고, 증상이 이어지면 제품을 가지고 의료진을 찾으세요.\n\n**바이어라면**\n\n해외에서 K-뷰티를 들여오는 파트너에게 위조품은 평판과 직결됩니다. 브랜드와의 공급 계약이나 유통 권한을 증명하는 서류, 제조번호별 출고 기록, 판매 국가의 등록 정보를 거래 전에 맞춰 보세요. 시세보다 크게 낮은 병행 물량일수록 출처를 먼저 물어야 합니다.\n\n## 한눈에 정리\n\n- 올해 10월까지 해외에서 차단된 K-뷰티 위조 판매글은 6만 1천여 건, 지난해 연간보다 약 71% 많습니다.\n- 압수된 위조 기능성화장품 12종에서는 기능성 성분이 나오지 않았습니다.\n- 국가인증상표는 휴대폰 카메라로 확인할 수 있지만, 참여 제품에만 붙습니다.\n- 공식 판매처, 판매자 정보, 표기, 제형을 함께 확인하세요.\n\n## 라벨르엘비와 함께\n\n라벨르엘비는 K-뷰티를 들여오려는 해외 파트너와 브랜드를 잇는 유통·협업 상담을 진행합니다. 관심 있는 제품군과 판매 국가를 알려 주시면, 공급 경로와 거래 전에 확인할 서류부터 함께 정리해 드립니다. 이 글은 일반 정보이며, 화장품 사용 후 생긴 피부 이상은 자격을 갖춘 의료 전문가와 상담하시기 바랍니다.",
+   "body_en": "The Korean serum you always use is listed online at close to half the price. The bottle, the logo and the product page all look the same. Before it goes in your basket, one question remains: did that brand actually make it? The more popular K-beauty becomes, the more that question matters.\n\n## 61,000 listings, and counting faster\n\nOn December 9, Korea's Ministry of Intellectual Property said it had blocked more than 61,000 listings for counterfeit Korean beauty products on overseas online platforms through October. That is about 71% more than the 36,000 blocked in all of last year.\n\n- **Middle East:** In the UAE, four criminal raids carried out with local investigators led to the seizure of more than 8,000 fake cosmetics.\n- **Southeast Asia:** In earlier data covering January to August, the region accounted for 56.6% of blocked counterfeit cosmetics listings (The Herald Business).\n- **Korea is not immune:** In September, authorities announced a case in which about 83,000 fake items made in China, spanning 61 cosmetics, health supplements and other products, had been sold as genuine on Korean marketplaces (Money Today).\n\nMore blocked listings also mean stronger enforcement. Still, it is a sign that running into a fake is now an everyday possibility for shoppers.\n\n## The real problem: nobody knows what is inside\n\nA counterfeit costs you more than money. When Korea's Ministry of Food and Drug Safety (MFDS) tested 12 functional cosmetics seized in the September case, it detected none of the functional ingredients. Because such products skip quality testing, the ministry said, neither their function nor their safety can be assured.\n\nTests on fakes of well-known international brands are also instructive. The Korea Consumer Agency examined 34 counterfeit cosmetics seized by police and found harmful substances above legal limits in 11 of them. Six fake perfumes contained methanol, and three hand creams contained CMIT and MIT, preservatives not permitted in those cosmetics (Sateconomy). These were not K-beauty fakes, but they show the risk of any product whose manufacturing is unknown.\n\n> Checking authenticity is not a favor to the brand. It is how you know what is touching your skin.\n\n## A national mark you can check with your phone\n\nThere is now a new way to verify. Under the K-brand government certification program, launched on October 7, the Korean government itself owns a national certification mark, registers it abroad, and lets participating companies put it on their products.\n\n- **How to check:** Point your phone camera at the mark. No separate app is needed.\n- **Who is in:** As of November 17, 81 companies had applied to take part.\n- **What is next:** From next year, the program is set to expand to products sold within Korea.\n\nKeep two things in mind. The mark appears only on products from participating companies, so its absence does not mean an item is fake. Nor is it a grade for quality or results.\n\n## A checklist for before and after you buy\n\nFakes have become sophisticated enough that appearance alone rarely settles the matter. Several clues together are safer than any single one.\n\n**Before you buy**\n\n- **Look at the seller's name:** Check who is actually selling, not just which platform you are on, and compare it with the retailers listed on the brand's official website.\n- **Question extreme discounts:** A low price does not prove a product is fake. But if it is far below the usual price, or a countdown sale is rushing you to pay, check again.\n\n**When it arrives**\n\n- **Read the label:** Look for misspelled Korean, the responsible seller's name, the batch number and the use-by date. Items seized in September carried misprinted company names and batch numbers with no production record (CIRS).\n- **Compare the texture:** If the scent, color or feel is clearly different from the genuine product you used before, hold off.\n- **If in doubt, stop and keep records:** Save photos of the product and your order details, and contact the brand's customer service. In Korea, the 1372 Consumer Counseling Center can advise you.\n- **If your skin reacts, see a doctor:** Stop using the product at the first sign of stinging or a rash. If symptoms continue, take the product with you to a medical professional.\n\n**If you are a trade buyer**\n\nFor partners importing K-beauty, a single fake can damage a reputation. Before you trade, match up the supply agreement or proof of distribution rights, shipping records by batch number, and registration details for your market. The further a parallel offer falls below the market price, the sooner you should ask where it came from.\n\n## Key takeaways\n\n- More than 61,000 counterfeit K-beauty listings were blocked overseas through October, about 71% more than in all of last year.\n- None of the functional ingredients were found in 12 seized fake functional cosmetics.\n- The national certification mark can be checked with a phone camera, but only participating products carry it.\n- Check the official retailer list, the seller, the label and the texture together.\n\n## Working with La Belle LB\n\nLa Belle LB advises overseas partners who want to bring in K-beauty, connecting them with brands for distribution and collaboration. Tell us which products and markets interest you, and we will start by mapping the supply route and the documents to check before you trade. This article is general information. If you develop a skin problem after using a cosmetic, please consult a qualified medical professional.",
+   "seo": {
+    "title_ko": "K-뷰티 정품 확인법: 위조 화장품 피하는 체크리스트",
+    "title_en": "How to check if K-beauty is authentic: a buyer's checklist",
+    "desc_ko": "올해 해외에서 K-뷰티 위조 판매글 6만 1천여 건이 차단됐습니다. 위조 화장품의 위험, 휴대폰으로 확인하는 국가인증상표, 구매 전후 체크리스트를 정리했습니다.",
+    "desc_en": "Over 61,000 fake K-beauty listings were blocked in 2026. The risks, Korea's phone-scannable mark, and what to check before and after buying.",
+    "keywords": [
+     "K-뷰티 정품 확인",
+     "위조 화장품",
+     "가짜 화장품 구별",
+     "K-브랜드 정부인증제도",
+     "국가인증상표",
+     "한국 화장품 공식 판매처",
+     "화장품 제조번호",
+     "authentic K-beauty",
+     "fake Korean skincare",
+     "counterfeit cosmetics",
+     "K-brand certification mark",
+     "K-beauty distributor",
+     "K-beauty UAE"
+    ]
+   },
+   "cta": "partnership",
+   "medical_review": true,
+   "sources": [
+    [
+     "지식재산처(KDI 경제교육·정보센터) · 가짜 K-미용 꼼짝마! 온·오프라인 단속으로 약 7만 건 차단·압수 (2026-12-09)",
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=290986",
+     "2026-12-09"
+    ],
+    [
+     "The Herald Business · S. Korea's IP agency blocks, seizes over 70,000 counterfeit K-beauty products this year (2026-12-09)",
+     "https://mbiz.heraldcorp.com/article/10963767",
+     "2026-12-09"
+    ],
+    [
+     "연합뉴스(한민족센터) · 지식재산처 K-뷰티 위조상품 차단·압수 보도 (2026-12-09)",
+     "https://www.koreancenter.or.kr/news/articleView.html?idxno=1451452",
+     "2026-12-09"
+    ],
+    [
+     "The Herald Business · Over 37,000 counterfeit K-beauty products blocked online this year (2026-09-21)",
+     "https://mbiz.heraldcorp.com/article/10880049",
+     "2026-09-21"
+    ],
+    [
+     "머니투데이 · \"어쩐지 효과 없더라\"…쿠팡서 산 'SK-Ⅱ·고려은단' 중국산 짝퉁이었다 (2026-09-17)",
+     "https://www.mt.co.kr/thebio/2026/09/17/2026091714175912510",
+     "2026-09-17"
+    ],
+    [
+     "CIRS Group · South Korea: Large-Scale Online Counterfeit Cosmetics Distribution Uncovered (2026-09-23)",
+     "https://www.cirs-group.com/en/cosmetics/south-korea-cosmetics-regulatory-update-large-scale-online-counterfeit-cosmetics-distribution-uncovered",
+     "2026-09-23"
+    ],
+    [
+     "토요경제 · 소비자원, 위조 향수서 메탄올 검출…기준치 최대 484배 (2026-08-14)",
+     "https://www.sateconomy.co.kr/news/view/1065584752209278",
+     "2026-08-14"
+    ],
+    [
+     "위키트리 · 너무 싸다 했더니… SNS서 팔던 유명 화장품, 유해물질 검사 결과 '충격' (2026-08-14)",
+     "https://www.wikitree.co.kr/articles/1152563",
+     "2026-08-14"
+    ],
+    [
+     "지식재산처(정책브리핑) · 'K-브랜드 정부인증제도' 제1기 참여기업 간담회 (2026-11-17)",
+     "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156789607",
+     "2026-11-17"
+    ],
+    [
+     "지식재산처(KDI 경제교육·정보센터) · K-브랜드 정부인증제도 본격 시행 (2026-10-07)",
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=287892&topic=P",
+     "2026-10-07"
+    ],
+    [
+     "정책브리핑(정책기자단) · 해외 명품부터 K-뷰티까지…국경 없는 '위조상품' 주의보 (2026-10-31)",
+     "https://www.korea.kr/news/policyNewsView.do?newsId=148974502",
+     "2026-10-31"
+    ],
+    [
+     "이코노미스트 · \"한달이면 짝퉁 나온다 … 전 세계로 번진 '가짜 K뷰티' 비상\" (2026-09-13)",
+     "https://economist.co.kr/article/view/ecn202609080023",
+     "2026-09-13"
+    ]
+   ],
+   "cover_ai": false,
+   "written": "2026-12-15",
+   "cover": "nova/covers/2026-12-authentic-kbeauty-check.webp"
+  },
+  {
    "id": "2026-12-exosome-cream-vs-injection",
    "category": "skin",
    "countries": [
